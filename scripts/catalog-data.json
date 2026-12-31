@@ -1,0 +1,2426 @@
+{
+  "CAT": [
+    {
+      "cat": "S1-2001",
+      "name": "Boc-L-Alanine",
+      "category": "Amino acids",
+      "cas": "15761-38-3",
+      "type": "Protected amino acid",
+      "slug": "s1-2001"
+    },
+    {
+      "cat": "S1-2002",
+      "name": "Fmoc-Glycine",
+      "category": "Amino acids",
+      "cas": "29022-11-5",
+      "type": "Protected amino acid",
+      "slug": "s1-2002"
+    },
+    {
+      "cat": "S1-2003",
+      "name": "Fmoc-L-Leucine",
+      "category": "Amino acids",
+      "cas": "35661-60-0",
+      "type": "Protected amino acid",
+      "slug": "s1-2003"
+    },
+    {
+      "cat": "S1-2004",
+      "name": "Fmoc-L-Lysine(Boc)",
+      "category": "Amino acids",
+      "cas": "71989-26-9",
+      "type": "Protected amino acid",
+      "slug": "s1-2004"
+    },
+    {
+      "cat": "S1-2005",
+      "name": "Fmoc-L-Proline",
+      "category": "Amino acids",
+      "cas": "71989-31-6",
+      "type": "Protected amino acid",
+      "slug": "s1-2005"
+    },
+    {
+      "cat": "S1-2006",
+      "name": "L-Arginine",
+      "category": "Amino acids",
+      "cas": "74-79-3",
+      "type": "Free amino acid",
+      "slug": "s1-2006"
+    },
+    {
+      "cat": "S1-2007",
+      "name": "L-Cysteine",
+      "category": "Amino acids",
+      "cas": "52-90-4",
+      "type": "Free amino acid",
+      "slug": "s1-2007"
+    },
+    {
+      "cat": "S1-2008",
+      "name": "L-Glutathione (reduced)",
+      "category": "Amino acids",
+      "cas": "70-18-8",
+      "type": "Tripeptide / reagent",
+      "slug": "s1-2008"
+    },
+    {
+      "cat": "S1-2009",
+      "name": "L-Histidine",
+      "category": "Amino acids",
+      "cas": "71-00-1",
+      "type": "Free amino acid",
+      "slug": "s1-2009"
+    },
+    {
+      "cat": "S1-2010",
+      "name": "L-Tryptophan",
+      "category": "Amino acids",
+      "cas": "73-22-3",
+      "type": "Free amino acid",
+      "slug": "s1-2010"
+    },
+    {
+      "cat": "S1-3001",
+      "name": "Anti-GAPDH, monoclonal",
+      "category": "Antibodies",
+      "cas": "[CAT]",
+      "type": "Loading-control antibody",
+      "slug": "s1-3001"
+    },
+    {
+      "cat": "S1-3002",
+      "name": "Anti-His Tag, monoclonal",
+      "category": "Antibodies",
+      "cas": "[CAT]",
+      "type": "Affinity-tag antibody",
+      "slug": "s1-3002"
+    },
+    {
+      "cat": "S1-3003",
+      "name": "Anti-beta-Actin, monoclonal",
+      "category": "Antibodies",
+      "cas": "[CAT]",
+      "type": "Loading-control antibody",
+      "slug": "s1-3003"
+    },
+    {
+      "cat": "S1-3004",
+      "name": "Goat Anti-Rabbit IgG (HRP)",
+      "category": "Antibodies",
+      "cas": "[CAT]",
+      "type": "Secondary antibody",
+      "slug": "s1-3004"
+    },
+    {
+      "cat": "S1-1001",
+      "name": "BPC-157",
+      "category": "Peptides",
+      "cas": "137525-51-0",
+      "type": "Catalog peptide",
+      "slug": "s1-1001"
+    },
+    {
+      "cat": "S1-1018",
+      "name": "CJC-1295 With DAC",
+      "category": "Peptides",
+      "cas": "863288-34-0",
+      "type": "Catalog peptide",
+      "slug": "s1-1018"
+    },
+    {
+      "cat": "S1-1036",
+      "name": "CJC-1295 Without DAC",
+      "category": "Peptides",
+      "cas": "221231-10-3",
+      "type": "Catalog peptide",
+      "slug": "s1-1036"
+    },
+    {
+      "cat": "S1-1019",
+      "name": "Dihexa",
+      "category": "Peptides",
+      "cas": "1401708-83-5",
+      "type": "Catalog peptide",
+      "slug": "s1-1019"
+    },
+    {
+      "cat": "S1-1020",
+      "name": "Epitalon (Epithalon)",
+      "category": "Peptides",
+      "cas": "307297-39-8",
+      "type": "Catalog peptide",
+      "slug": "s1-1020"
+    },
+    {
+      "cat": "S1-1021",
+      "name": "GHK-Cu (Copper peptide)",
+      "category": "Peptides",
+      "cas": "89030-95-5",
+      "type": "Catalog peptide",
+      "slug": "s1-1021"
+    },
+    {
+      "cat": "S1-1022",
+      "name": "Ipamorelin",
+      "category": "Peptides",
+      "cas": "170851-70-4",
+      "type": "Catalog peptide",
+      "slug": "s1-1022"
+    },
+    {
+      "cat": "S1-1023",
+      "name": "Kisspeptin-10",
+      "category": "Peptides",
+      "cas": "374675-21-5",
+      "type": "Catalog peptide",
+      "slug": "s1-1023"
+    },
+    {
+      "cat": "S1-1024",
+      "name": "KPV",
+      "category": "Peptides",
+      "cas": "67727-97-3",
+      "type": "Catalog peptide",
+      "slug": "s1-1024"
+    },
+    {
+      "cat": "S1-1013",
+      "name": "Melanotan II",
+      "category": "Peptides",
+      "cas": "121062-08-6",
+      "type": "Catalog peptide",
+      "slug": "s1-1013"
+    },
+    {
+      "cat": "S1-1025",
+      "name": "MOTS-c",
+      "category": "Peptides",
+      "cas": "1627580-64-6",
+      "type": "Catalog peptide",
+      "slug": "s1-1025"
+    },
+    {
+      "cat": "S1-1026",
+      "name": "NAD+",
+      "category": "Peptides",
+      "cas": "53-84-9",
+      "type": "Coenzyme",
+      "slug": "s1-1026"
+    },
+    {
+      "cat": "S1-1014",
+      "name": "Oxytocin acetate",
+      "category": "Peptides",
+      "cas": "6233-83-6",
+      "type": "Catalog peptide",
+      "slug": "s1-1014"
+    },
+    {
+      "cat": "S1-1027",
+      "name": "PT-141 (Bremelanotide)",
+      "category": "Peptides",
+      "cas": "189691-06-3",
+      "type": "Catalog peptide",
+      "slug": "s1-1027"
+    },
+    {
+      "cat": "S1-1002",
+      "name": "GLP3R",
+      "category": "Peptides",
+      "cas": "2381089-83-2",
+      "type": "Catalog peptide",
+      "slug": "s1-1002"
+    },
+    {
+      "cat": "S1-1028",
+      "name": "Selank",
+      "category": "Peptides",
+      "cas": "129954-34-3",
+      "type": "Catalog peptide",
+      "slug": "s1-1028"
+    },
+    {
+      "cat": "S1-1029",
+      "name": "Semaglutide",
+      "category": "Peptides",
+      "cas": "910463-68-2",
+      "type": "Catalog peptide",
+      "slug": "s1-1029"
+    },
+    {
+      "cat": "S1-1030",
+      "name": "Semax",
+      "category": "Peptides",
+      "cas": "80714-61-0",
+      "type": "Catalog peptide",
+      "slug": "s1-1030"
+    },
+    {
+      "cat": "S1-1031",
+      "name": "Sermorelin",
+      "category": "Peptides",
+      "cas": "86168-78-7",
+      "type": "Catalog peptide",
+      "slug": "s1-1031"
+    },
+    {
+      "cat": "S1-1032",
+      "name": "TB-500 (Thymosin beta-4)",
+      "category": "Peptides",
+      "cas": "77591-33-4",
+      "type": "Catalog peptide",
+      "slug": "s1-1032"
+    },
+    {
+      "cat": "S1-1033",
+      "name": "Tesamorelin",
+      "category": "Peptides",
+      "cas": "218949-48-5",
+      "type": "Catalog peptide",
+      "slug": "s1-1033"
+    },
+    {
+      "cat": "S1-1003",
+      "name": "Tirzepatide",
+      "category": "Peptides",
+      "cas": "2023788-19-2",
+      "type": "Catalog peptide",
+      "slug": "s1-1003"
+    },
+    {
+      "cat": "S1-1034",
+      "name": "GLOW (GHK-Cu / BPC-157 / TB-500 blend)",
+      "category": "Peptides",
+      "cas": "[Blend]",
+      "type": "Peptide blend",
+      "slug": "s1-1034"
+    },
+    {
+      "cat": "S1-1035",
+      "name": "Cartalax",
+      "category": "Peptides",
+      "cas": "[Confirm from CoA]",
+      "type": "Catalog peptide",
+      "slug": "s1-1035"
+    },
+    {
+      "cat": "S1-1037",
+      "name": "Survodutide",
+      "category": "Peptides",
+      "cas": "[Confirm from CoA]",
+      "type": "Catalog peptide",
+      "slug": "s1-1037"
+    },
+    {
+      "cat": "S1-1038",
+      "name": "Mazdutide",
+      "category": "Peptides",
+      "cas": "[Confirm from CoA]",
+      "type": "Catalog peptide",
+      "slug": "s1-1038"
+    },
+    {
+      "cat": "S1-1039",
+      "name": "Eloralintide",
+      "category": "Peptides",
+      "cas": "[Confirm from CoA]",
+      "type": "Catalog peptide",
+      "slug": "s1-1039"
+    },
+    {
+      "cat": "S1-1042",
+      "name": "SS-31 (Elamipretide)",
+      "category": "Peptides",
+      "cas": "736992-21-5",
+      "type": "Catalog peptide",
+      "slug": "s1-1042"
+    },
+    {
+      "cat": "S1-1043",
+      "name": "Tesamorelin + Ipamorelin Blend",
+      "category": "Peptides",
+      "cas": "[Blend]",
+      "type": "Peptide blend",
+      "slug": "s1-1043"
+    },
+    {
+      "cat": "S1-1044",
+      "name": "Semax + Selank Blend",
+      "category": "Peptides",
+      "cas": "[Blend]",
+      "type": "Peptide blend",
+      "slug": "s1-1044"
+    },
+    {
+      "cat": "S1-1045",
+      "name": "CJC-1295 (no DAC) + Ipamorelin Blend",
+      "category": "Peptides",
+      "cas": "[Blend]",
+      "type": "Peptide blend",
+      "slug": "s1-1045"
+    },
+    {
+      "cat": "S1-1046",
+      "name": "VIP (Vasoactive Intestinal Peptide)",
+      "category": "Peptides",
+      "cas": "[Confirm from CoA]",
+      "type": "Catalog peptide",
+      "slug": "s1-1046"
+    },
+    {
+      "cat": "S1-1047",
+      "name": "Cagrilintide",
+      "category": "Peptides",
+      "cas": "[Confirm from CoA]",
+      "type": "Catalog peptide",
+      "slug": "s1-1047"
+    },
+    {
+      "cat": "S1-1048",
+      "name": "AOD-9604",
+      "category": "Peptides",
+      "cas": "[Confirm from CoA]",
+      "type": "Catalog peptide",
+      "slug": "s1-1048"
+    },
+    {
+      "cat": "S1-1049",
+      "name": "Testagen",
+      "category": "Peptides",
+      "cas": "[Confirm from CoA]",
+      "type": "Catalog peptide",
+      "slug": "s1-1049"
+    },
+    {
+      "cat": "S1-1050",
+      "name": "5-Amino-1MQ",
+      "category": "Peptides",
+      "cas": "[Confirm from CoA]",
+      "type": "Catalog peptide",
+      "slug": "s1-1050"
+    },
+    {
+      "cat": "S1-1051",
+      "name": "DSIP (Delta Sleep-Inducing Peptide)",
+      "category": "Peptides",
+      "cas": "[Confirm from CoA]",
+      "type": "Catalog peptide",
+      "slug": "s1-1051"
+    },
+    {
+      "cat": "S1-1040",
+      "name": "KLOW Blend",
+      "category": "Peptides",
+      "cas": "[Blend]",
+      "type": "Peptide blend",
+      "slug": "s1-1040"
+    },
+    {
+      "cat": "S1-1041",
+      "name": "BPC-157 + TB-500 Blend",
+      "category": "Peptides",
+      "cas": "[Blend]",
+      "type": "Peptide blend",
+      "slug": "s1-1041"
+    },
+    {
+      "cat": "S1-4001",
+      "name": "Bovine Serum Albumin (BSA)",
+      "category": "Proteins",
+      "cas": "9048-46-8",
+      "type": "Carrier / blocking protein",
+      "slug": "s1-4001"
+    },
+    {
+      "cat": "S1-4002",
+      "name": "Human EGF, recombinant",
+      "category": "Proteins",
+      "cas": "62253-63-8",
+      "type": "Growth factor",
+      "slug": "s1-4002"
+    },
+    {
+      "cat": "S1-4003",
+      "name": "Human FGF-basic, recombinant",
+      "category": "Proteins",
+      "cas": "131094-16-1",
+      "type": "Growth factor",
+      "slug": "s1-4003"
+    },
+    {
+      "cat": "S1-4004",
+      "name": "Human Insulin, recombinant",
+      "category": "Proteins",
+      "cas": "11061-68-0",
+      "type": "Recombinant protein",
+      "slug": "s1-4004"
+    },
+    {
+      "cat": "S1-4005",
+      "name": "Human Serum Albumin, recombinant",
+      "category": "Proteins",
+      "cas": "70024-90-7",
+      "type": "Carrier protein",
+      "slug": "s1-4005"
+    },
+    {
+      "cat": "S1-4006",
+      "name": "Lysozyme (hen egg white)",
+      "category": "Proteins",
+      "cas": "12650-88-3",
+      "type": "Enzyme",
+      "slug": "s1-4006"
+    },
+    {
+      "cat": "S1-4007",
+      "name": "Streptavidin, recombinant",
+      "category": "Proteins",
+      "cas": "9013-20-1",
+      "type": "Binding protein",
+      "slug": "s1-4007"
+    },
+    {
+      "cat": "S1-5001",
+      "name": "DTT (Dithiothreitol)",
+      "category": "Reagents",
+      "cas": "3483-12-3",
+      "type": "Reducing agent",
+      "slug": "s1-5001"
+    },
+    {
+      "cat": "S1-5002",
+      "name": "EDTA, disodium salt",
+      "category": "Reagents",
+      "cas": "6381-92-6",
+      "type": "Chelating agent",
+      "slug": "s1-5002"
+    },
+    {
+      "cat": "S1-5003",
+      "name": "HEPES buffer",
+      "category": "Reagents",
+      "cas": "7365-45-9",
+      "type": "Buffer",
+      "slug": "s1-5003"
+    },
+    {
+      "cat": "S1-5004",
+      "name": "IPTG",
+      "category": "Reagents",
+      "cas": "367-93-1",
+      "type": "Induction reagent",
+      "slug": "s1-5004"
+    },
+    {
+      "cat": "S1-5005",
+      "name": "TRIS base",
+      "category": "Reagents",
+      "cas": "77-86-1",
+      "type": "Buffer",
+      "slug": "s1-5005"
+    },
+    {
+      "cat": "S1-5006",
+      "name": "Tween 20",
+      "category": "Reagents",
+      "cas": "9005-64-5",
+      "type": "Surfactant",
+      "slug": "s1-5006"
+    },
+    {
+      "cat": "S1-5007",
+      "name": "Bacteriostatic Water (0.9% benzyl alcohol)",
+      "category": "Reagents",
+      "cas": "[—]",
+      "type": "Reconstitution solvent",
+      "slug": "s1-5007"
+    },
+    {
+      "cat": "S1-5008",
+      "name": "Acetic Acid Solution 0.6%",
+      "category": "Reagents",
+      "cas": "[—]",
+      "type": "Reconstitution solvent",
+      "slug": "s1-5008"
+    },
+    {
+      "cat": "S1-5009",
+      "name": "Phosphate Buffered Saline (PBS)",
+      "category": "Reagents",
+      "cas": "[—]",
+      "type": "Reconstitution solvent",
+      "slug": "s1-5009"
+    }
+  ],
+  "DETAIL": {
+    "S1-1001": {
+      "formula": "C62H98N16O22",
+      "mw": "1419.5 g/mol",
+      "seq": "Gly-Glu-Pro-Pro-Pro-Gly-Lys-Pro-Ala-Asp-Asp-Ala-Gly-Leu-Val",
+      "code": "GEPPPGKPADDAGLV",
+      "desc": "Synthetic pentadecapeptide supplied as a reference material for in vitro and preclinical laboratory research.",
+      "sizes": [
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              14
+            ],
+            [
+              10,
+              12
+            ],
+            [
+              50,
+              9
+            ],
+            [
+              100,
+              7
+            ]
+          ]
+        },
+        {
+          "mg": "5 mg",
+          "tiers": [
+            [
+              5,
+              12
+            ],
+            [
+              10,
+              10
+            ],
+            [
+              50,
+              7
+            ],
+            [
+              100,
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1002": {
+      "formula": "[Confirm from CoA]",
+      "mw": "[Confirm from CoA]",
+      "seq": "[Modified peptide — confirm from CoA]",
+      "code": "[—]",
+      "desc": "Synthetic peptide, a GIP / GLP-1 / glucagon receptor tri-agonist analog, supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "5 mg",
+          "tiers": [
+            [
+              5,
+              13
+            ],
+            [
+              10,
+              11
+            ],
+            [
+              50,
+              8
+            ],
+            [
+              100,
+              6
+            ]
+          ]
+        },
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              14
+            ],
+            [
+              10,
+              12
+            ],
+            [
+              50,
+              9
+            ],
+            [
+              100,
+              7
+            ]
+          ]
+        },
+        {
+          "mg": "20 mg",
+          "tiers": [
+            [
+              5,
+              16
+            ],
+            [
+              10,
+              14
+            ],
+            [
+              50,
+              11
+            ],
+            [
+              100,
+              9
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1003": {
+      "formula": "C225H348N48O68",
+      "mw": "4813.5 g/mol",
+      "seq": "[Modified peptide — confirm from CoA]",
+      "code": "[—]",
+      "desc": "Synthetic peptide, a GIP / GLP-1 receptor dual-agonist analog, supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "5 mg",
+          "tiers": [
+            [
+              5,
+              13.5
+            ],
+            [
+              10,
+              11.5
+            ],
+            [
+              50,
+              8.5
+            ],
+            [
+              100,
+              6.5
+            ]
+          ]
+        },
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              14.5
+            ],
+            [
+              10,
+              12.5
+            ],
+            [
+              50,
+              9.5
+            ],
+            [
+              100,
+              7.5
+            ]
+          ]
+        },
+        {
+          "mg": "20 mg",
+          "tiers": [
+            [
+              5,
+              16.5
+            ],
+            [
+              10,
+              14.5
+            ],
+            [
+              50,
+              11.5
+            ],
+            [
+              100,
+              9.5
+            ]
+          ]
+        },
+        {
+          "mg": "40 mg",
+          "tiers": [
+            [
+              5,
+              21
+            ],
+            [
+              10,
+              19
+            ],
+            [
+              50,
+              16
+            ],
+            [
+              100,
+              14
+            ]
+          ]
+        },
+        {
+          "mg": "50 mg",
+          "tiers": [
+            [
+              5,
+              23
+            ],
+            [
+              10,
+              21
+            ],
+            [
+              50,
+              18
+            ],
+            [
+              100,
+              16
+            ]
+          ]
+        },
+        {
+          "mg": "60 mg",
+          "tiers": [
+            [
+              5,
+              25
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              50,
+              20
+            ],
+            [
+              100,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1020": {
+      "formula": "C14H22N4O9",
+      "mw": "390.35 g/mol",
+      "seq": "Ala-Glu-Asp-Gly",
+      "code": "AEDG",
+      "desc": "Synthetic tetrapeptide (also written Epithalon) supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              14
+            ],
+            [
+              10,
+              12
+            ],
+            [
+              50,
+              9
+            ],
+            [
+              100,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1025": {
+      "formula": "[Confirm from CoA]",
+      "mw": "[Confirm from CoA]",
+      "seq": "[Confirm from CoA]",
+      "code": "[—]",
+      "desc": "Mitochondrial-derived peptide supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              14
+            ],
+            [
+              10,
+              12
+            ],
+            [
+              50,
+              9
+            ],
+            [
+              100,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1013": {
+      "formula": "C50H69N15O9",
+      "mw": "1024.2 g/mol",
+      "seq": "[Confirm from CoA]",
+      "code": "[—]",
+      "desc": "Synthetic melanocortin receptor agonist analog supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              14
+            ],
+            [
+              10,
+              12
+            ],
+            [
+              50,
+              9
+            ],
+            [
+              100,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1014": {
+      "formula": "C43H66N12O12S2",
+      "mw": "1007.19 g/mol",
+      "seq": "[Confirm from CoA]",
+      "code": "[—]",
+      "desc": "Synthetic nonapeptide (acetate salt) supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "5 mg",
+          "tiers": [
+            [
+              5,
+              13
+            ],
+            [
+              10,
+              11
+            ],
+            [
+              50,
+              8
+            ],
+            [
+              100,
+              6
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1018": {
+      "formula": "[Confirm from CoA]",
+      "mw": "[Confirm from CoA]",
+      "seq": "[Confirm from CoA]",
+      "code": "[—]",
+      "desc": "Synthetic growth-hormone-releasing factor analog with drug affinity complex (DAC), supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              22
+            ],
+            [
+              10,
+              20
+            ],
+            [
+              50,
+              17
+            ],
+            [
+              100,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1036": {
+      "formula": "[Confirm from CoA]",
+      "mw": "[Confirm from CoA]",
+      "seq": "[Confirm from CoA]",
+      "code": "[—]",
+      "desc": "Synthetic growth-hormone-releasing factor analog (modified GRF 1-29, without DAC), supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "5 mg",
+          "tiers": [
+            [
+              5,
+              14
+            ],
+            [
+              10,
+              11
+            ],
+            [
+              50,
+              8
+            ],
+            [
+              100,
+              6
+            ]
+          ]
+        },
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              17
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              50,
+              12
+            ],
+            [
+              100,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1019": {
+      "formula": "[Confirm from CoA]",
+      "mw": "[Confirm from CoA]",
+      "seq": "[Confirm from CoA]",
+      "code": "[—]",
+      "desc": "Synthetic peptide supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              13
+            ],
+            [
+              10,
+              11
+            ],
+            [
+              50,
+              8
+            ],
+            [
+              100,
+              6
+            ]
+          ]
+        },
+        {
+          "mg": "20 mg",
+          "tiers": [
+            [
+              5,
+              15.5
+            ],
+            [
+              10,
+              13.5
+            ],
+            [
+              50,
+              10.5
+            ],
+            [
+              100,
+              8.5
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1021": {
+      "formula": "[Cu complex — see data sheet]",
+      "mw": "[Confirm from CoA]",
+      "seq": "[Confirm from CoA]",
+      "code": "[—]",
+      "desc": "Copper tripeptide complex supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "100 mg",
+          "tiers": [
+            [
+              5,
+              14
+            ],
+            [
+              10,
+              12
+            ],
+            [
+              50,
+              9
+            ],
+            [
+              100,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1022": {
+      "formula": "C38H49N9O5",
+      "mw": "711.85 g/mol",
+      "seq": "[Confirm from CoA]",
+      "code": "[—]",
+      "desc": "Synthetic growth-hormone secretagogue peptide supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              15
+            ],
+            [
+              10,
+              13
+            ],
+            [
+              50,
+              10
+            ],
+            [
+              100,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1023": {
+      "formula": "[Confirm from CoA]",
+      "mw": "[Confirm from CoA]",
+      "seq": "[Confirm from CoA]",
+      "code": "[—]",
+      "desc": "Synthetic kisspeptin fragment supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              17
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              50,
+              12
+            ],
+            [
+              100,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1024": {
+      "formula": "C19H33N5O4",
+      "mw": "395.50 g/mol",
+      "seq": "Lys-Pro-Val",
+      "code": "KPV",
+      "desc": "Synthetic tripeptide (Lys-Pro-Val) supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              14
+            ],
+            [
+              10,
+              12
+            ],
+            [
+              50,
+              9
+            ],
+            [
+              100,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1027": {
+      "formula": "C50H68N14O10",
+      "mw": "1025.2 g/mol",
+      "seq": "[Confirm from CoA]",
+      "code": "[—]",
+      "desc": "Synthetic melanocortin receptor agonist (bremelanotide) supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              17
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              50,
+              12
+            ],
+            [
+              100,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1028": {
+      "formula": "[Confirm from CoA]",
+      "mw": "[Confirm from CoA]",
+      "seq": "[Confirm from CoA]",
+      "code": "[—]",
+      "desc": "Synthetic heptapeptide supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              14
+            ],
+            [
+              10,
+              12
+            ],
+            [
+              50,
+              9
+            ],
+            [
+              100,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1029": {
+      "formula": "C187H291N45O59",
+      "mw": "4113.6 g/mol",
+      "seq": "[Confirm from CoA]",
+      "code": "[—]",
+      "desc": "Synthetic GLP-1 receptor agonist analog supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "5 mg",
+          "tiers": [
+            [
+              5,
+              13
+            ],
+            [
+              10,
+              11
+            ],
+            [
+              50,
+              8
+            ],
+            [
+              100,
+              6
+            ]
+          ]
+        },
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              15
+            ],
+            [
+              10,
+              13
+            ],
+            [
+              50,
+              10
+            ],
+            [
+              100,
+              8
+            ]
+          ]
+        },
+        {
+          "mg": "20 mg",
+          "tiers": [
+            [
+              5,
+              17
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              50,
+              12
+            ],
+            [
+              100,
+              10
+            ]
+          ]
+        },
+        {
+          "mg": "30 mg",
+          "tiers": [
+            [
+              5,
+              19
+            ],
+            [
+              10,
+              17
+            ],
+            [
+              50,
+              14
+            ],
+            [
+              100,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1037": {
+      "formula": "[Confirm from CoA]",
+      "mw": "[Confirm from CoA]",
+      "seq": "[Confirm from CoA]",
+      "code": "[—]",
+      "desc": "Synthetic GLP-1 / glucagon receptor dual-agonist analog supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              20
+            ],
+            [
+              10,
+              18
+            ],
+            [
+              50,
+              15
+            ],
+            [
+              100,
+              13
+            ]
+          ]
+        },
+        {
+          "mg": "20 mg",
+          "tiers": [
+            [
+              5,
+              25
+            ],
+            [
+              10,
+              23
+            ],
+            [
+              50,
+              20
+            ],
+            [
+              100,
+              18
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1040": {
+      "formula": "[Blend — see data sheet]",
+      "mw": "[—]",
+      "seq": "[Blend: GHK-Cu 50 mg + TB-500 10 mg + BPC-157 10 mg + KPV 10 mg]",
+      "code": "[—]",
+      "desc": "Blended peptide reference material (GHK-Cu 50 mg + TB-500 10 mg + BPC-157 10 mg + KPV 10 mg per vial; 80 mg total).",
+      "sizes": [
+        {
+          "mg": "80 mg",
+          "tiers": [
+            [
+              5,
+              21
+            ],
+            [
+              10,
+              19
+            ],
+            [
+              50,
+              16
+            ],
+            [
+              100,
+              14
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1041": {
+      "formula": "[Blend — see data sheet]",
+      "mw": "[—]",
+      "seq": "[Blend of BPC-157 and TB-500 — see data sheet]",
+      "code": "[—]",
+      "desc": "Blended peptide reference material (BPC-157 and TB-500). Component masses are stated on the data sheet.",
+      "sizes": [
+        {
+          "mg": "5 mg + 5 mg",
+          "tiers": [
+            [
+              5,
+              15
+            ],
+            [
+              10,
+              13
+            ],
+            [
+              50,
+              10
+            ],
+            [
+              100,
+              8
+            ]
+          ]
+        },
+        {
+          "mg": "10 mg + 10 mg",
+          "tiers": [
+            [
+              5,
+              18
+            ],
+            [
+              10,
+              16
+            ],
+            [
+              50,
+              13
+            ],
+            [
+              100,
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1038": {
+      "formula": "[Confirm from CoA]",
+      "mw": "[Confirm from CoA]",
+      "seq": "[Confirm from CoA]",
+      "code": "[—]",
+      "desc": "Synthetic GLP-1 / glucagon receptor dual-agonist analog supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              20
+            ],
+            [
+              10,
+              18
+            ],
+            [
+              50,
+              15
+            ],
+            [
+              100,
+              13
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1039": {
+      "formula": "[Confirm from CoA]",
+      "mw": "[Confirm from CoA]",
+      "seq": "[Confirm from CoA]",
+      "code": "[—]",
+      "desc": "Synthetic amylin receptor agonist analog supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "5 mg",
+          "tiers": [
+            [
+              5,
+              26
+            ],
+            [
+              10,
+              24
+            ],
+            [
+              50,
+              21
+            ],
+            [
+              100,
+              19
+            ]
+          ]
+        },
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              39
+            ],
+            [
+              10,
+              37
+            ],
+            [
+              50,
+              34
+            ],
+            [
+              100,
+              32
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1042": {
+      "formula": "[Confirm from CoA]",
+      "mw": "[Confirm from CoA]",
+      "seq": "[Confirm from CoA]",
+      "code": "[—]",
+      "desc": "Synthetic mitochondria-targeting tetrapeptide supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              17
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              50,
+              12
+            ],
+            [
+              100,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1030": {
+      "formula": "[Confirm from CoA]",
+      "mw": "[Confirm from CoA]",
+      "seq": "[Confirm from CoA]",
+      "code": "[—]",
+      "desc": "Synthetic peptide supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              14
+            ],
+            [
+              10,
+              12
+            ],
+            [
+              50,
+              9
+            ],
+            [
+              100,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1031": {
+      "formula": "[Confirm from CoA]",
+      "mw": "[Confirm from CoA]",
+      "seq": "[Confirm from CoA]",
+      "code": "[—]",
+      "desc": "Synthetic growth-hormone-releasing hormone analog supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              17
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              50,
+              12
+            ],
+            [
+              100,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1032": {
+      "formula": "[Confirm from CoA]",
+      "mw": "[Confirm from CoA]",
+      "seq": "[Confirm from CoA]",
+      "code": "[—]",
+      "desc": "Synthetic thymosin beta-4 fragment supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              15
+            ],
+            [
+              10,
+              13
+            ],
+            [
+              50,
+              10
+            ],
+            [
+              100,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1026": {
+      "formula": "C21H27N7O14P2",
+      "mw": "663.43 g/mol",
+      "seq": "[—]",
+      "code": "[—]",
+      "desc": "Nicotinamide adenine dinucleotide (NAD+), a coenzyme supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "500 mg",
+          "tiers": [
+            [
+              5,
+              15
+            ],
+            [
+              10,
+              13
+            ],
+            [
+              50,
+              10
+            ],
+            [
+              100,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1033": {
+      "formula": "C221H366N72O67S",
+      "mw": "5135.9 g/mol",
+      "seq": "[Confirm from CoA]",
+      "code": "[—]",
+      "desc": "Synthetic growth-hormone-releasing factor analog supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              20
+            ],
+            [
+              10,
+              18
+            ],
+            [
+              50,
+              15
+            ],
+            [
+              100,
+              13
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1034": {
+      "formula": "[Blend — see data sheet]",
+      "mw": "[—]",
+      "seq": "[Blend of GHK-Cu, BPC-157 and TB-500 — see data sheet]",
+      "code": "[—]",
+      "desc": "Blended peptide reference material (GHK-Cu, BPC-157 and TB-500). Component masses are stated on the data sheet.",
+      "sizes": [
+        {
+          "mg": "70 mg",
+          "tiers": [
+            [
+              5,
+              20
+            ],
+            [
+              10,
+              18
+            ],
+            [
+              50,
+              15
+            ],
+            [
+              100,
+              13
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1035": {
+      "formula": "[Confirm from CoA]",
+      "mw": "[Confirm from CoA]",
+      "seq": "[Confirm from CoA]",
+      "code": "[—]",
+      "desc": "Synthetic peptide supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              14
+            ],
+            [
+              10,
+              12
+            ],
+            [
+              50,
+              9
+            ],
+            [
+              100,
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1043": {
+      "formula": "[Blend — see data sheet]",
+      "mw": "[—]",
+      "seq": "[Blend: Tesamorelin 10 mg + Ipamorelin 5 mg]",
+      "code": "[—]",
+      "desc": "Blended peptide reference material (Tesamorelin 10 mg + Ipamorelin 5 mg per vial).",
+      "sizes": [
+        {
+          "mg": "10 mg + 5 mg",
+          "tiers": [
+            [
+              5,
+              20
+            ],
+            [
+              10,
+              18
+            ],
+            [
+              50,
+              15
+            ],
+            [
+              100,
+              13
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1044": {
+      "formula": "[Blend — see data sheet]",
+      "mw": "[—]",
+      "seq": "[Blend: Semax 10 mg + Selank 10 mg]",
+      "code": "[—]",
+      "desc": "Blended peptide reference material (Semax 10 mg + Selank 10 mg per vial).",
+      "sizes": [
+        {
+          "mg": "10 mg + 10 mg",
+          "tiers": [
+            [
+              5,
+              18
+            ],
+            [
+              10,
+              16
+            ],
+            [
+              50,
+              13
+            ],
+            [
+              100,
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1045": {
+      "formula": "[Blend — see data sheet]",
+      "mw": "[—]",
+      "seq": "[Blend: CJC-1295 without DAC 10 mg + Ipamorelin 10 mg]",
+      "code": "[—]",
+      "desc": "Blended peptide reference material (CJC-1295 without DAC 10 mg + Ipamorelin 10 mg per vial).",
+      "sizes": [
+        {
+          "mg": "10 mg + 10 mg",
+          "tiers": [
+            [
+              5,
+              19
+            ],
+            [
+              10,
+              17
+            ],
+            [
+              50,
+              14
+            ],
+            [
+              100,
+              12
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1046": {
+      "formula": "[Confirm from CoA]",
+      "mw": "[Confirm from CoA]",
+      "seq": "[Confirm from CoA]",
+      "code": "[—]",
+      "desc": "Synthetic VIP (vasoactive intestinal peptide), a 28-aa neuropeptide, supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              17
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              50,
+              12
+            ],
+            [
+              100,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1047": {
+      "formula": "[Confirm from CoA]",
+      "mw": "[Confirm from CoA]",
+      "seq": "[Confirm from CoA]",
+      "code": "[—]",
+      "desc": "Cagrilintide, a long-acting amylin analog, supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              18
+            ],
+            [
+              10,
+              16
+            ],
+            [
+              50,
+              13
+            ],
+            [
+              100,
+              11
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1048": {
+      "formula": "[Confirm from CoA]",
+      "mw": "[Confirm from CoA]",
+      "seq": "[Confirm from CoA]",
+      "code": "[—]",
+      "desc": "AOD-9604, a modified fragment of human growth hormone (hGH 176-191), supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              22
+            ],
+            [
+              10,
+              20
+            ],
+            [
+              50,
+              17
+            ],
+            [
+              100,
+              15
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1049": {
+      "formula": "[Confirm from CoA]",
+      "mw": "[Confirm from CoA]",
+      "seq": "[Confirm from CoA]",
+      "code": "[—]",
+      "desc": "Testagen, a short synthetic peptide bioregulator (Lys-Glu-Asp-Gly), supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "20 mg",
+          "tiers": [
+            [
+              5,
+              17
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              50,
+              12
+            ],
+            [
+              100,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1050": {
+      "formula": "[Confirm from CoA]",
+      "mw": "[Confirm from CoA]",
+      "seq": "[Confirm from CoA]",
+      "code": "[—]",
+      "desc": "5-Amino-1MQ (5-amino-1-methylquinolinium), a small-molecule NNMT inhibitor, supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "50 mg",
+          "tiers": [
+            [
+              5,
+              17
+            ],
+            [
+              10,
+              15
+            ],
+            [
+              50,
+              12
+            ],
+            [
+              100,
+              10
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-1051": {
+      "formula": "[Confirm from CoA]",
+      "mw": "[Confirm from CoA]",
+      "seq": "[Confirm from CoA]",
+      "code": "[—]",
+      "desc": "DSIP (delta sleep-inducing peptide), a 9-aa neuropeptide, supplied as a reference material for laboratory research.",
+      "sizes": [
+        {
+          "mg": "10 mg",
+          "tiers": [
+            [
+              5,
+              15
+            ],
+            [
+              10,
+              13
+            ],
+            [
+              50,
+              10
+            ],
+            [
+              100,
+              8
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-5008": {
+      "formula": "[—]",
+      "mw": "[—]",
+      "seq": "[—]",
+      "code": "[—]",
+      "unit": "vial",
+      "desc": "0.6% acetic acid solution for reconstitution of lyophilized research peptides.",
+      "sizes": [
+        {
+          "mg": "10 mL",
+          "tiers": [
+            [
+              5,
+              4.5
+            ],
+            [
+              10,
+              4
+            ],
+            [
+              50,
+              3
+            ],
+            [
+              100,
+              2.5
+            ]
+          ]
+        },
+        {
+          "mg": "30 mL",
+          "tiers": [
+            [
+              5,
+              6
+            ],
+            [
+              10,
+              5.5
+            ],
+            [
+              50,
+              4.5
+            ],
+            [
+              100,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-5009": {
+      "formula": "[—]",
+      "mw": "[—]",
+      "seq": "[—]",
+      "code": "[—]",
+      "unit": "vial",
+      "desc": "Phosphate buffered saline (PBS) solution for dilution and reconstitution in laboratory research.",
+      "sizes": [
+        {
+          "mg": "10 mL",
+          "tiers": [
+            [
+              5,
+              4.5
+            ],
+            [
+              10,
+              4
+            ],
+            [
+              50,
+              3
+            ],
+            [
+              100,
+              2.5
+            ]
+          ]
+        },
+        {
+          "mg": "30 mL",
+          "tiers": [
+            [
+              5,
+              6
+            ],
+            [
+              10,
+              5.5
+            ],
+            [
+              50,
+              4.5
+            ],
+            [
+              100,
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-5007": {
+      "formula": "[—]",
+      "mw": "[—]",
+      "seq": "[—]",
+      "code": "[—]",
+      "unit": "vial",
+      "desc": "Sterile water containing 0.9% benzyl alcohol as a bacteriostatic preservative, for reconstitution of lyophilized research materials.",
+      "sizes": [
+        {
+          "mg": "10 mL",
+          "tiers": [
+            [
+              5,
+              4
+            ],
+            [
+              10,
+              3.5
+            ],
+            [
+              50,
+              2.5
+            ],
+            [
+              100,
+              2
+            ]
+          ]
+        },
+        {
+          "mg": "30 mL",
+          "tiers": [
+            [
+              5,
+              5.5
+            ],
+            [
+              10,
+              5
+            ],
+            [
+              50,
+              4
+            ],
+            [
+              100,
+              3.5
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-4001": {
+      "formula": "[—]",
+      "mw": "~66.5 kDa",
+      "seq": "[Protein — see data sheet]",
+      "code": "[—]",
+      "desc": "Bovine serum albumin for use as a carrier and blocking protein in laboratory research applications.",
+      "sizes": [
+        {
+          "mg": "5 g",
+          "tiers": [
+            [
+              1,
+              38
+            ],
+            [
+              5,
+              32
+            ],
+            [
+              10,
+              27
+            ],
+            [
+              25,
+              22
+            ]
+          ]
+        }
+      ]
+    },
+    "S1-5005": {
+      "formula": "C4H11NO3",
+      "mw": "121.14 g/mol",
+      "seq": "[—]",
+      "code": "[—]",
+      "desc": "TRIS base buffer reagent for laboratory research use.",
+      "sizes": [
+        {
+          "mg": "500 g",
+          "tiers": [
+            [
+              1,
+              24
+            ],
+            [
+              5,
+              20
+            ],
+            [
+              10,
+              16
+            ],
+            [
+              25,
+              13
+            ]
+          ]
+        }
+      ]
+    }
+  },
+  "images": {
+    "S1-5007": [
+      "s1-5007-1.jpg",
+      "s1-5007-2.jpg"
+    ],
+    "S1-5008": [
+      "s1-5008-1.jpg",
+      "s1-5008-2.jpg"
+    ],
+    "S1-5009": [
+      "s1-5009-1.jpg",
+      "s1-5009-2.jpg"
+    ],
+    "S1-1043": [
+      "s1-1043-1.jpg",
+      "s1-1043-2.jpg"
+    ],
+    "S1-1021": [
+      "s1-1021-1.jpg",
+      "s1-1021-2.jpg"
+    ],
+    "S1-1040": [
+      "s1-1040-1.jpg",
+      "s1-1040-2.jpg"
+    ],
+    "S1-1034": [
+      "s1-1034-1.jpg",
+      "s1-1034-2.jpg"
+    ],
+    "S1-1044": [
+      "s1-1044-1.jpg",
+      "s1-1044-2.jpg"
+    ],
+    "S1-1031": [
+      "s1-1031-1.jpg",
+      "s1-1031-2.jpg"
+    ],
+    "S1-1042": [
+      "s1-1042-1.jpg",
+      "s1-1042-2.jpg"
+    ],
+    "S1-1037": [
+      "s1-1037-1.jpg",
+      "s1-1037-2.jpg"
+    ],
+    "S1-1032": [
+      "s1-1032-1.jpg",
+      "s1-1032-2.jpg"
+    ],
+    "S1-1033": [
+      "s1-1033-1.jpg",
+      "s1-1033-2.jpg"
+    ],
+    "S1-1003": [
+      "s1-1003-1.jpg",
+      "s1-1003-2.jpg"
+    ],
+    "S1-1025": [
+      "s1-1025-1.jpg",
+      "s1-1025-2.jpg"
+    ],
+    "S1-1014": [
+      "s1-1014-1.jpg",
+      "s1-1014-2.jpg"
+    ],
+    "S1-1026": [
+      "s1-1026-1.jpg",
+      "s1-1026-2.jpg"
+    ],
+    "S1-1027": [
+      "s1-1027-1.jpg",
+      "s1-1027-2.jpg"
+    ],
+    "S1-1028": [
+      "s1-1028-1.jpg",
+      "s1-1028-2.jpg"
+    ],
+    "S1-1029": [
+      "s1-1029-1.jpg",
+      "s1-1029-2.jpg"
+    ],
+    "S1-1030": [
+      "s1-1030-1.jpg",
+      "s1-1030-2.jpg"
+    ],
+    "S1-1024": [
+      "s1-1024-1.jpg",
+      "s1-1024-2.jpg"
+    ],
+    "S1-1038": [
+      "s1-1038-1.jpg",
+      "s1-1038-2.jpg"
+    ],
+    "S1-1013": [
+      "s1-1013-1.jpg",
+      "s1-1013-2.jpg"
+    ],
+    "S1-1045": [
+      "s1-1045-1.jpg",
+      "s1-1045-2.jpg"
+    ],
+    "S1-1023": [
+      "s1-1023-1.jpg",
+      "s1-1023-2.jpg"
+    ],
+    "S1-1022": [
+      "s1-1022-1.jpg",
+      "s1-1022-2.jpg"
+    ],
+    "S1-1001": [
+      "s1-1001-1.jpg",
+      "s1-1001-2.jpg"
+    ],
+    "S1-1002": [
+      "s1-1002-1.jpg",
+      "s1-1002-2.jpg"
+    ],
+    "S1-1035": [
+      "s1-1035-1.jpg",
+      "s1-1035-2.jpg"
+    ],
+    "S1-1018": [
+      "s1-1018-1.jpg",
+      "s1-1018-2.jpg"
+    ],
+    "S1-1036": [
+      "s1-1036-1.jpg",
+      "s1-1036-2.jpg"
+    ],
+    "S1-1019": [
+      "s1-1019-1.jpg",
+      "s1-1019-2.jpg"
+    ],
+    "S1-1041": [
+      "s1-1041-1.jpg",
+      "s1-1041-2.jpg"
+    ],
+    "S1-1039": [
+      "s1-1039-1.jpg",
+      "s1-1039-2.jpg"
+    ],
+    "S1-1020": [
+      "s1-1020-1.jpg",
+      "s1-1020-2.jpg"
+    ]
+  }
+}
