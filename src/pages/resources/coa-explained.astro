@@ -1,0 +1,36 @@
+---
+import Base from '../../layouts/Base.astro';
+export const prerender = true;
+const title = 'How to read a certificate of analysis';
+---
+<Base title={title} path={"/resources/coa-explained"}>
+<div class="wrap" style="padding:20px 24px 72px">
+    <nav class="crumbs" aria-label="Breadcrumb" style="padding-top:0"><a href="/">Home</a> / <a href="/resources">Resources</a> / <span style="color:var(--ink)">Technical note</span></nav>
+    <article class="prose" style="padding-top:24px">
+      <p class="mono muted" style="font-size:13px;margin-bottom:8px">Analytics · October 7, 2026</p>
+      <h1 style="font-size:clamp(28px,3.4vw,40px);margin-bottom:16px">How to read a certificate of analysis</h1>
+      <p style="font-size:18px;color:var(--text)">A certificate of analysis (CoA) is the document that reports what a specific lot of material actually is and how pure it is, as measured by defined analytical methods. It is lot-specific: two lots of the same product have two different certificates, because each was tested independently. Reading one well means knowing what each field represents and how to judge whether a result meets its specification.</p>
+
+      <h2>Lot identification</h2>
+      <p>The top of the certificate identifies the product name, catalog number and, critically, the lot or batch number. The lot number is the link between the physical vial in front of you and the data on the page, so it should match the label exactly. Dates of manufacture, testing and release, along with recommended storage and a retest or expiry date where applicable, also appear here.</p>
+
+      <h2>Identity</h2>
+      <p>Identity confirms the material is the intended compound. For peptides and small proteins this is usually established by mass spectrometry: the certificate reports the theoretical molecular weight alongside the observed mass, and the two should agree within a stated tolerance. Supporting identity data may include the amino acid sequence, molecular formula and, for some products, retention time against a reference standard.</p>
+
+      <h2>Purity</h2>
+      <p>Purity is most often determined by reverse-phase HPLC and reported as a percentage of total peak area at a specified detection wavelength. The certificate states the method, the column conditions where relevant, and the specification the lot was tested against, for example a minimum of 98% by RP-HPLC. The reported result should meet or exceed that specification. A representative chromatogram is often attached so you can see the main peak and any minor impurities for yourself.</p>
+
+      <h2>Content, counter-ion and water</h2>
+      <p>Purity by HPLC is not the same as how much peptide is in the vial. Net peptide content accounts for non-peptide mass such as bound water and counter-ions and is covered in detail in a companion note. The certificate may also report the counter-ion (for example acetate or trifluoroacetate), residual solvent, and water content by Karl Fischer titration, each against its own specification.</p>
+
+      <h2>Appearance and other attributes</h2>
+      <p>Appearance is a simple visual check, such as "white to off-white lyophilized powder." Depending on the product and its intended use, a certificate may add attributes like endotoxin level, residual reagents, or biological activity. Each attribute lists a method, a specification and the measured result.</p>
+
+      <h2>How to judge a lot at a glance</h2>
+      <p>Read a CoA by walking down the attributes and checking three things for each: that there is a defined specification, that a method is named, and that the measured result meets the specification. If identity is confirmed, purity meets its limit, and the lot number matches your vial, the material is what it claims to be. When a result sits close to its limit, or an attribute you need is not reported, that is the moment to contact the supplier before use.</p>
+
+      <p class="muted" style="font-size:14px;margin-top:24px">This note is general reference material. [Confirm the specific methods and specifications Science1 reports before publication.]</p>
+      <p style="margin-top:12px"><a href="/resources" style="font-weight:500">← Back to resources</a></p>
+    </article>
+  </div>
+</Base>

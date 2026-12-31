@@ -1,0 +1,34 @@
+---
+import Base from '../layouts/Base.astro';
+export const prerender = true;
+const title = 'Custom synthesis';
+const description = 'Custom peptide synthesis and protein expression, quoted to your sequence and scale.';
+---
+<Base title={title} description={description} path={"/custom-synthesis"}>
+<div class="wrap" style="padding:20px 24px 72px">
+    <nav class="crumbs" aria-label="Breadcrumb" style="padding-top:0"><a href="/">Home</a> / <span style="color:var(--ink)">Custom synthesis</span></nav>
+    <div style="display:flex;flex-wrap:wrap;gap:48px;padding-top:24px">
+      <div style="flex:1 1 440px;min-width:0">
+        <h1 style="font-size:clamp(28px,3.4vw,40px);margin-bottom:16px">Custom synthesis &amp; quotes</h1>
+        <p style="font-size:17px;color:var(--text);margin-bottom:28px">Send a sequence or product, a purity target and a quantity. A chemist reviews each request and replies with a quote and lead time. The same form covers bulk catalog orders and custom work.</p>
+        <ol class="steps">
+          <li><span class="n">1</span><div><h3>Send your request</h3><p style="color:var(--text)">Product or sequence, quantity, purity target and packaging.</p></div></li>
+          <li><span class="n">2</span><div><h3>Technical review</h3><p style="color:var(--text)">A specialist confirms feasibility and the analytical package.</p></div></li>
+          <li><span class="n">3</span><div><h3>Quote &amp; lead time</h3><p style="color:var(--text)">You receive a written quote within [X business days].</p></div></li>
+        </ol>
+      </div>
+      <form class="card" data-form="quote" style="flex:1 1 440px;display:flex;flex-direction:column;gap:14px">
+        <h2 style="font-size:22px">Request a quote</h2>
+        <div class="form-grid">
+          <div><label for="qf-name">Full name</label><input id="qf-name" required autocomplete="name"></div>
+          <div><label for="qf-org">Organization</label><input id="qf-org" required autocomplete="organization"></div>
+          <div><label for="qf-email">Work email</label><input id="qf-email" type="email" required autocomplete="email"></div>
+          <div><label for="qf-type">Request type</label><select id="qf-type"><option>Catalog item, bulk quantity</option><option>Custom peptide synthesis</option><option>Custom protein expression</option><option>Analytical / QC service</option><option>Other</option></select></div>
+        </div>
+        <div><label for="qf-detail">Product or sequence, quantity, purity target</label><textarea id="qf-detail" required></textarea></div>
+        <button class="btn btn-primary" type="submit">Send request</button>
+        <p class="form-msg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</Base>

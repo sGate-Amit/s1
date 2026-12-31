@@ -1,0 +1,29 @@
+---
+import Base from '../layouts/Base.astro';
+export const prerender = true;
+const title = 'Quality';
+const description = 'Characterization, documentation and quality standards behind every Science1 lot.';
+---
+<Base title={title} description={description} path={"/quality"}>
+<div class="wrap" style="padding:20px 24px 72px">
+    <nav class="crumbs" aria-label="Breadcrumb" style="padding-top:0"><a href="/">Home</a> / <span style="color:var(--ink)">Quality</span></nav>
+    <h1 style="font-size:clamp(28px,3.4vw,40px);margin:24px 0 16px">Quality &amp; release testing</h1>
+    <p style="font-size:17px;color:var(--text);max-width:720px;margin-bottom:40px">Each lot is tested before release. Results are published on its certificate of analysis, and the raw analytical data can be downloaded from the product page.</p>
+    <div class="table-box" style="margin-bottom:48px">
+      <table class="data" style="min-width:640px">
+        <thead><tr><th scope="col">Attribute</th><th scope="col">Method</th><th scope="col">Specification</th><th scope="col">Reported on</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Identity</strong></td><td>Mass spectrometry ([ESI or MALDI])</td><td>Observed mass matches theoretical within [tolerance]</td><td>CoA, MS spectrum</td></tr>
+          <tr><td><strong>Purity</strong></td><td>Reverse-phase HPLC, [wavelength] nm</td><td>[SPEC] % area</td><td>CoA, chromatogram</td></tr>
+          <tr><td><strong>Appearance</strong></td><td>Visual</td><td>[Specification by product type]</td><td>CoA</td></tr>
+          <tr><td><strong>Content / concentration</strong></td><td>[Method]</td><td>[Report or spec]</td><td>CoA</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="grid g-auto-280">
+      <div class="card"><h3>Testing laboratory</h3><p style="color:var(--text);margin-top:8px">[Lab name, location and accreditation]</p></div>
+      <div class="card"><h3>Quality management</h3><p style="color:var(--text);margin-top:8px">[Certification and scope]. <a href="/resources">Download certificate</a></p></div>
+      <div class="card"><h3>Lot traceability</h3><p style="color:var(--text);margin-top:8px">The lot number on each label links to its certificate in our <a href="/resources">download center</a>.</p></div>
+    </div>
+  </div>
+</Base>

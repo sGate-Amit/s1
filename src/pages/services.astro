@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+export const prerender = true;
+const title = 'Services';
+const description = 'Analytical, QC, bulk scale-up, conjugation and protein expression services from Science1.';
+---
+<Base title={title} description={description} path={"/services"}>
+<div class="wrap" style="padding:20px 24px 72px">
+    <nav class="crumbs" aria-label="Breadcrumb" style="padding-top:0"><a href="/">Home</a> / <span style="color:var(--ink)">Services</span></nav>
+    <h1 style="font-size:clamp(28px,3.4vw,40px);margin:24px 0 16px">Services</h1>
+    <p style="font-size:17px;color:var(--text);max-width:720px;margin-bottom:40px">Beyond the catalog, Science1 supports research programs with manufacturing, analytical and formulation services. Each engagement is scoped with a specialist and delivered with full documentation.</p>
+    <div class="grid g-auto-280" style="margin-bottom:48px">
+      <div class="card"><h3>Analytical &amp; QC services</h3><p style="color:var(--text);margin-top:8px">RP-HPLC, mass spectrometry, purity and identity testing for your own materials or ours.</p></div>
+      <div class="card"><h3>Bulk &amp; scale-up manufacturing</h3><p style="color:var(--text);margin-top:8px">Gram to kilogram quantities of catalog or custom items, quoted to your schedule.</p></div>
+      <div class="card"><h3>Conjugation &amp; labeling</h3><p style="color:var(--text);margin-top:8px">Fluorescent, biotin and carrier-protein conjugation, plus modification and formulation.</p></div>
+      <div class="card"><h3>Protein expression &amp; purification</h3><p style="color:var(--text);margin-top:8px">Recombinant expression and multi-step purification to defined purity targets.</p></div>
+      <div class="card"><h3>Stability &amp; storage studies</h3><p style="color:var(--text);margin-top:8px">[Study types offered, conditions and reporting.]</p></div>
+      <div class="card"><h3>Custom formulation</h3><p style="color:var(--text);margin-top:8px">Buffer, lyophilization and fill-finish to your specification.</p></div>
+    </div>
+    <div class="card bg-surface" style="display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+      <div><h3 style="margin-bottom:4px">Discuss a project</h3><p class="muted">Tell us what you need and a specialist will scope it with you.</p></div>
+      <a class="btn btn-primary" href="/custom-synthesis">Request a quote</a>
+    </div>
+  </div>
+</Base>

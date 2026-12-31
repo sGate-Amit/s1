@@ -1,0 +1,33 @@
+---
+import Base from '../layouts/Base.astro';
+export const prerender = true;
+const title = 'Resources';
+const description = 'Certificates of analysis, safety data sheets, technical notes and handling guidance from Science1.';
+---
+<Base title={title} description={description} path="/resources">
+<div class="wrap" style="padding:20px 24px 72px">
+    <nav class="crumbs" aria-label="Breadcrumb" style="padding-top:0"><a href="/">Home</a> / <span style="color:var(--ink)">Resources</span></nav>
+    <h1 style="font-size:clamp(28px,3.4vw,40px);margin:24px 0 32px">Documentation &amp; resources</h1>
+    <div style="display:flex;flex-wrap:wrap;gap:32px;margin-bottom:56px">
+      <div class="card" style="flex:1 1 360px">
+        <h2 style="font-size:20px;margin-bottom:8px">Certificate of analysis by lot</h2>
+        <p class="muted" style="margin-bottom:18px">Enter the lot number printed on the label.</p>
+        <form data-lot style="display:flex;flex-wrap:wrap;gap:8px">
+          <div style="flex:1 1 180px"><label for="lot-res">Lot number</label><input id="lot-res" class="mono" placeholder="S1-[CAT]-[LOT]"></div>
+          <button class="btn btn-dark" type="submit" style="align-self:flex-end">Look up</button>
+        </form>
+        <p class="form-msg" role="status"></p>
+      </div>
+      <div class="doclist" style="flex:1 1 420px">
+        <div class="row"><div><strong>Safety data sheets</strong><p class="muted" style="font-size:14px">All catalog products, GHS format</p></div><a href="/resources" style="font-weight:500">Browse</a></div>
+        <div class="row"><div><strong>Quality certificate</strong><p class="muted" style="font-size:14px">[Certificate name]</p></div><a href="/resources" style="font-weight:500">Download PDF</a></div>
+        <div class="row"><div><strong>Product catalog</strong><p class="muted" style="font-size:14px">Current catalog and specifications</p></div><a href="/resources" style="font-weight:500">Download PDF</a></div>
+        <div class="row"><div><strong>Terms &amp; Conditions</strong><p class="muted" style="font-size:14px">Including research-use and supply terms</p></div><a href="/terms" style="font-weight:500">Read</a></div>
+      </div>
+    </div>
+    <h2 style="margin-bottom:16px">Technical notes</h2>
+    <div data-notes style="margin-bottom:56px"></div>
+    <h2 style="margin-bottom:16px">Frequently asked questions</h2>
+    <div class="doclist" data-faq></div>
+  </div>
+</Base>

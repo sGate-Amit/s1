@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+export const prerender = true;
+---
+<Base title="Page not found" noindex={true} path="/404">
+  <div class="wrap" style="padding:80px 0;text-align:center">
+    <p class="mono muted">404</p>
+    <h1 style="font-size:32px;margin:8px 0 12px">Page not found</h1>
+    <p class="muted" style="margin-bottom:20px">The page you’re looking for doesn’t exist or has moved.</p>
+    <a class="btn btn-primary" href="/catalog">Browse the catalog</a>
+  </div>
+</Base>

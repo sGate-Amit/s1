@@ -1,0 +1,48 @@
+---
+import { SITE_URL } from '../lib/config';
+
+interface Props {
+  title: string;
+  description?: string;
+  /** Path (e.g. "/catalog"); canonical is built from SITE_URL. */
+  path?: string;
+  image?: string;
+  type?: string;
+  /** Optional JSON-LD object(s) injected as <script type="application/ld+json">. */
+  jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+  noindex?: boolean;
+}
+const {
+  title,
+  description = 'Characterized research proteins, peptides and reference materials, supplied direct from synthesis to verified research organizations.',
+  path = Astro.url.pathname,
+  image = '/og-default.png',
+  type = 'website',
+  jsonLd,
+  noindex = false,
+} = Astro.props;
+
+const canonical = new URL(path, SITE_URL).toString();
+const ogImage = image.startsWith('http') ? image : new URL(image, SITE_URL).toString();
+const fullTitle = title.includes('Science1') ? title : `${title} — Science1`;
+const ldArray = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
+---
+<title>{fullTitle}</title>
+<meta name="description" content={description} />
+<link rel="canonical" href={canonical} />
+{noindex && <meta name="robots" content="noindex,nofollow" />}
+
+<meta property="og:type" content={type} />
+<meta property="og:site_name" content="Science1" />
+<meta property="og:title" content={fullTitle} />
+<meta property="og:description" content={description} />
+<meta property="og:url" content={canonical} />
+<meta property="og:image" content={ogImage} />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={fullTitle} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={ogImage} />
+
+{ldArray.map((ld) => (
+  <script type="application/ld+json" set:html={JSON.stringify(ld)} />
+))}

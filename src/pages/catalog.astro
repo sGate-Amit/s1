@@ -1,0 +1,132 @@
+---
+import Base from '../layouts/Base.astro';
+import { listProducts, listCategories } from '../lib/products';
+import { money } from '../lib/format';
+
+// SSR so search/sort/filter run per request against Medusa.
+export const prerender = false;
+
+const url = Astro.url;
+const q = url.searchParams.get('q')?.trim() || '';
+const sort = url.searchParams.get('sort') || 'title';
+const categoryHandle = url.searchParams.get('category') || '';
+
+const orderMap: Record<string, string> = {
+  title: 'title',
+  '-title': '-title',
+  newest: '-created_at',
+};
+const order = orderMap[sort] || 'title';
+
+const categories = await listCategories();
+const categoryId = categories.find((c) => c.handle === categoryHandle)?.id;
+
+const { products, count } = await listProducts({ q, order, categoryId, limit: 100 });
+
+const title = q ? `Search: ${q}` : 'Peptide catalog';
+const description = 'Our current catalog peptides and reference materials, listed alphabetically. Supplied for laboratory research to verified research accounts.';
+---
+<Base title={title} description={description} path="/catalog">
+  <div class="page catalog active">
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span style="color:var(--ink)">Catalog</span></nav>
+    <div style="padding:20px 0 28px">
+      <h1 style="font-size:clamp(28px,3.4vw,40px)">Peptide catalog</h1>
+      <p class="muted" style="margin-top:8px">Our current catalog peptides, listed alphabetically. All products supplied for laboratory research by verified research accounts.</p>
+    </div>
+
+    <div class="catalog-layout" style="padding-bottom:72px">
+      <aside class="filters" aria-label="Catalog filters">
+        <form id="filter-form" method="get" action="/catalog">
+          <fieldset>
+            <legend>Category</legend>
+            <label class="check"><input type="radio" name="category" value="" checked={!categoryHandle} /> All</label>
+            {categories.map((c) => (
+              <label class="check"><input type="radio" name="category" value={c.handle} checked={categoryHandle === c.handle} /> {c.name}</label>
+            ))}
+          </fieldset>
+          <fieldset>
+            <legend>Sort</legend>
+            <select name="sort" class="field">
+              <option value="title" selected={sort === 'title'}>Name A–Z</option>
+              <option value="-title" selected={sort === '-title'}>Name Z–A</option>
+              <option value="newest" selected={sort === 'newest'}>Newest</option>
+            </select>
+          </fieldset>
+          {q && <input type="hidden" name="q" value={q} />}
+          <button type="submit" class="btn btn-primary" style="width:100%;margin-bottom:8px">Apply</button>
+          <a class="btn btn-outline" style="width:100%" href="/catalog">Clear</a>
+          <p class="mono" style="font-size:13px;margin:12px 0 0" id="cat-total">{count} products</p>
+        </form>
+      </aside>
+
+      <div class="catalog-main">
+        <form data-search class="searchbar" role="search" method="get" action="/catalog" style="max-width:none;margin-bottom:16px">
+          <label class="sr" for="cat-q">Search the catalog</label>
+          <input id="cat-q" name="q" type="search" value={q} placeholder="Name, CAS no., catalog no. or sequence" />
+          <button type="submit">Search</button>
+        </form>
+
+        <div class="letterbar" data-letterbar aria-label="Jump to letter"></div>
+        <p class="muted" id="cat-count" style="font-size:14px;margin:8px 0 16px">{count} result{count === 1 ? '' : 's'}{q ? ` for “${q}”` : ''}</p>
+
+        {products.length === 0 ? (
+          <p class="muted">No products match. Try a different search, or <a href="/contact">request a product</a>.</p>
+        ) : (
+          <div class="table-box">
+            <table class="catalog-table">
+              <thead>
+                <tr>
+                  <th scope="col">Cat. no.</th>
+                  <th scope="col">Name</th>
+                  <th scope="col">Category</th>
+                  <th scope="col">CAS</th>
+                  <th scope="col">Docs</th>
+                  <th scope="col" class="num">From</th>
+                </tr>
+              </thead>
+              <tbody>
+                {products.map((p) => (
+                  <tr data-initial={(p.title[0] || '#').toUpperCase()}>
+                    <td class="mono" style="font-size:14px">{p.catalogNo}</td>
+                    <td><a href={`/products/${p.handle}`} style="font-weight:600">{p.title}</a></td>
+                    <td>{p.categories[0]?.name ? <span class="tag">{p.categories[0].name}</span> : null}</td>
+                    <td class="mono" style="font-size:14px">{p.cas || '—'}</td>
+                    <td style="font-size:14px"><a href={`/products/${p.handle}`}>CoA</a>, <a href="/resources">SDS</a></td>
+                    <td class="num mono">{p.priceFrom != null ? `from ${money(p.priceFrom, p.currency)}` : '—'}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        )}
+      </div>
+    </div>
+  </div>
+  </div>
+
+  <script>
+    // Build an A–Z letterbar and filter the rendered rows client-side.
+    const rows = Array.from(document.querySelectorAll<HTMLTableRowElement>('tbody tr[data-initial]'));
+    const bar = document.querySelector('[data-letterbar]');
+    if (bar && rows.length) {
+      const letters = Array.from(new Set(rows.map((r) => r.dataset.initial!))).sort();
+      const mk = (label: string, val: string | null) => {
+        const a = document.createElement('button');
+        a.type = 'button'; a.textContent = label; a.className = 'letter';
+        a.addEventListener('click', () => {
+          rows.forEach((r) => { r.style.display = !val || r.dataset.initial === val ? '' : 'none'; });
+          bar.querySelectorAll('.letter').forEach((b) => b.classList.remove('on'));
+          a.classList.add('on');
+        });
+        return a;
+      };
+      bar.appendChild(mk('All', null));
+      letters.forEach((l) => bar.appendChild(mk(l, l)));
+    }
+    // Auto-submit sort/category on change.
+    document.querySelectorAll('#filter-form select, #filter-form input[type=radio]').forEach((el) => {
+      el.addEventListener('change', () => (document.getElementById('filter-form') as HTMLFormElement).submit());
+    });
+  </script>
+</Base>

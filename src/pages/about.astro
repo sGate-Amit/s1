@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+export const prerender = true;
+const title = 'About';
+const description = 'Science1 — research proteins, peptides and reference materials, supplied direct from synthesis.';
+---
+<Base title={title} description={description} path={"/about"}>
+<div class="wrap" style="padding:20px 24px 72px">
+    <nav class="crumbs" aria-label="Breadcrumb" style="padding-top:0"><a href="/">Home</a> / <span style="color:var(--ink)">About</span></nav>
+    <div style="display:flex;flex-wrap:wrap;gap:48px;align-items:center;padding:24px 0 56px">
+      <div style="flex:1 1 520px;min-width:0">
+        <h1 style="font-size:clamp(28px,3.4vw,40px);margin-bottom:18px">About Science1</h1>
+        <p style="font-size:17px;color:var(--text);margin-bottom:16px">Science1 is a scaled-up lab manufacturer and supplies finished product materials directly to end users. We provide the highest quality materials at the best prices. This factory direct model saves customers time and conserves resources compared with traditional industry alternatives. Our company helps researchers acquire their project materials faster and more efficiently than what&rsquo;s been available to the market in the past.</p>
+        <p style="font-size:17px;color:var(--text);margin-bottom:16px">Our access to a broad depth of top-quality, pure peptides and proteins at factory-direct prices is what sets us apart from the industry normal. Please feel free to browse our catalog and test our products and let us know if you have any questions.</p>
+        <p style="font-size:17px;color:var(--text);margin-bottom:4px">Thank You,</p>
+        <p style="font-size:17px;color:var(--ink);font-weight:600">Science1 Team</p>
+      </div>
+      <div class="shot" data-art="scene-hero" style="flex:1 1 400px;min-height:320px"></div>
+    </div>
+    <h2 style="margin-bottom:20px">How we work</h2>
+    <div class="grid g-auto-280" style="margin-bottom:56px">
+      <div class="card"><h3>In-house manufacturing</h3><p style="color:var(--text);margin-top:8px">Synthesis, purification and lyophilization are carried out under documented, batch-controlled procedures &mdash; so every lot has a single chain of custody.</p></div>
+      <div class="card"><h3>Analytical QC on every lot</h3><p style="color:var(--text);margin-top:8px">Each lot is checked by reverse-phase HPLC for purity and by mass spectrometry for identity, and is released only with its own certificate of analysis.</p></div>
+      <div class="card"><h3>Factory-direct supply</h3><p style="color:var(--text);margin-top:8px">Materials ship straight from manufacture to the researcher, with no distributor layer &mdash; which is how we hold quality up and prices down.</p></div>
+    </div>
+    <h2 style="margin-bottom:8px">Our team</h2>
+    <p class="muted" style="margin:0 0 20px">Our team of scientists and account managers are here to support your research.</p>
+    <div class="grid g-auto-240" data-team></div>
+  </div>
+</Base>

@@ -1,0 +1,48 @@
+---
+import Base from '../layouts/Base.astro';
+export const prerender = true;
+const title = 'Terms & Conditions';
+const description = 'Terms of supply, research-use and access conditions for Science1.';
+---
+<Base title={title} description={description} path={"/terms"}>
+<div class="wrap" style="padding:20px 24px 72px">
+    <nav class="crumbs" aria-label="Breadcrumb" style="padding-top:0"><a href="/">Home</a> / <span style="color:var(--ink)">Terms &amp; Conditions</span></nav>
+    <div class="prose">
+      <h1 style="font-size:clamp(28px,3.4vw,40px);margin:24px 0 8px">Terms &amp; Conditions</h1>
+      <p class="muted">Last updated [DATE]. This is placeholder text for layout. [Replace with the client’s reviewed legal terms before launch.]</p>
+
+      <h2>1. Account access and intended use</h2>
+      <p>Products are supplied exclusively to qualified organizations for in vitro laboratory research and preclinical studies. Science1 serves universities, government laboratories, hospital research centers, CROs, and pharmaceutical and biotech R&amp;D groups. Account approval requires verification before purchase.</p>
+      <p>Products supplied by Science1 are intended for laboratory research use by qualified personnel. They are not drugs, foods, cosmetics or dietary supplements, and are not intended for administration to humans or animals, or for diagnostic or therapeutic use. The purchaser is responsible for determining suitability for its intended research and for compliance with all applicable laws and organizational policies.</p>
+
+      <h2>2. Ordering and verification</h2>
+      <p>[How accounts are verified, who may order, and how verification is maintained.]</p>
+
+      <h2>3. Pricing and payment</h2>
+      <p>[Pricing terms, currencies, taxes and accepted payment methods.]</p>
+
+      <h2>4. Shipping, storage and handling</h2>
+      <p>[Shipping methods, conditions, incoterms and handling responsibilities.]</p>
+
+      <h2>5. Returns, warranties and limitation of liability</h2>
+      <p>[Warranty scope, return policy and limitation of liability.]</p>
+
+      <h2>6. Compliance and acceptable use</h2>
+      <p>[Export control, end-use restrictions and acceptable-use terms.]</p>
+
+      <h2 id="eligibility">7. Eligibility &amp; Prohibited Uses</h2>
+      <p>Accounts are available to qualified organizations and registered research businesses conducting laboratory research. We do not supply, and will close accounts used for:</p>
+      <ul>
+        <li>Human or veterinary use, consumption, self-administration or administration to others</li>
+        <li>Wellness, anti-aging, med-spa, compounding or clinical end-user supply</li>
+        <li>Athletic performance, bodybuilding, tanning or cosmetic purposes</li>
+        <li>Resale, relabeling, marketplace listing or drop-shipping without written distribution authorization</li>
+        <li>Orders with affiliation or business identity that can't be verified, mismatched payment details, or prohibited shipping destinations (reshippers, freight forwarders)</li>
+      </ul>
+      <p>We may request more documentation, limit or cancel orders, and re-verify accounts at any time.</p>
+
+      <h2>8. Privacy</h2>
+      <p>[How account and order data is handled. Link to full privacy policy.]</p>
+    </div>
+  </div>
+</Base>

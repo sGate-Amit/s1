@@ -1,0 +1,14 @@
+---
+import Base from '../layouts/Base.astro';
+export const prerender = false;
+---
+<Base title="Cart" description="Your Science1 cart." path="/cart" noindex={true}>
+  <div class="wrap" style="padding:32px 0 72px;max-width:900px">
+    <h1 style="font-size:clamp(26px,3vw,34px);margin-bottom:8px">Your cart</h1>
+    <p class="muted">Use the cart panel to review items, then continue to checkout.</p>
+    <div style="display:flex;gap:10px;margin-top:20px">
+      <a class="btn btn-primary" href="/checkout">Go to checkout</a>
+      <a class="btn btn-outline" href="/catalog">Continue shopping</a>
+    </div>
+  </div>
+</Base>

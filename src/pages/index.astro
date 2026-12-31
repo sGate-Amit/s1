@@ -1,0 +1,146 @@
+---
+import Base from '../layouts/Base.astro';
+export const prerender = true;
+const title = 'Science1 — Research Proteins, Peptides & Reference Materials';
+const description = 'Characterized research proteins, peptides and reference materials, supplied direct from synthesis to verified research organizations.';
+const jsonLd = {
+  '@context':'https://schema.org','@type':'Organization',name:'Science1',
+  url: import.meta.env.PUBLIC_SITE_URL || 'https://s1.example.com',
+  description: description,
+};
+---
+<Base title={title} description={description} path="/" jsonLd={jsonLd}>
+<section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="kicker">Research proteins, peptides &amp; reference materials</p>
+        <h1>Characterized research proteins, supplied direct from synthesis.</h1>
+        <p class="lead">Science1 manufactures and supplies proteins, peptides, amino acids and biochemical reagents to research organizations. Every lot is released with its own certificate of analysis.</p>
+        <form class="searchbar" role="search" data-search>
+          <label class="sr" for="hero-q">Search the catalog</label>
+          <input id="hero-q" type="search" placeholder="Search by name, CAS number or catalog number">
+          <button type="submit">Search</button>
+        </form>
+        <div class="stat-row">
+          <div class="s"><b>Factory-direct</b><span>Pricing straight from synthesis</span></div>
+          <div class="s"><b>HPLC + MS</b><span>Purity and identity on every lot</span></div>
+          <div class="s"><b>Every lot</b><span>Released with its own CoA</span></div>
+        </div>
+      </div>
+      <div class="hero-side">
+        <div class="shot" data-art="info-offering" style="min-height:300px"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="facts" aria-label="Company facts">
+    <div class="wrap">
+      <div><strong>Recombinant proteins</strong><span>Expressed, purified and characterized in-house</span></div>
+      <div><strong>Catalog peptides</strong><span>Lyophilized, lot-specific CoA</span></div>
+      <div><strong>Amino acids &amp; reagents</strong><span>Building blocks and biochemicals</span></div>
+      <div><strong>Custom synthesis</strong><span>Your sequence, your specification</span></div>
+    </div>
+  </section>
+
+  <section class="band" style="padding-bottom:24px">
+    <div class="wrap">
+      <div class="section-head"><div><h2>Products &amp; services</h2><p>Browse the peptide catalog, or request custom synthesis and other product families.</p></div><a href="/catalog" style="font-weight:500">View peptide catalog</a></div>
+      <div class="grid g-auto-260" data-categories></div>
+    </div>
+  </section>
+
+  <section class="band bg-dark">
+    <div class="wrap" style="display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+      <div style="flex:1 1 520px;min-width:0">
+        <p class="kicker" style="color:#7FB4EC">Manufacturing &amp; services</p>
+        <h2 style="font-size:clamp(26px,3vw,36px);margin-bottom:18px">A manufacturer, not a reseller.</h2>
+        <p style="font-size:17px;margin-bottom:28px">Synthesis, recombinant expression, purification and release testing are carried out in-house at [FACILITY NAME, CITY]. Beyond the catalog, we provide custom synthesis, analytical services and scale-up manufacturing for research organizations.</p>
+        <div style="display:flex;flex-wrap:wrap;gap:12px"><a class="btn" style="background:#fff;color:#0F1B2D" href="/services">Our services</a><a class="btn" style="border-color:#fff;color:#fff" href="/custom-synthesis">Request custom synthesis</a></div>
+      </div>
+      <div style="flex:1 1 420px;min-width:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px">
+        <div style="border:1px solid var(--band-rule);border-radius:6px;padding:20px"><h3>Custom synthesis</h3><p style="font-size:14px;margin-top:4px">Peptides and proteins to your sequence and spec</p></div>
+        <div style="border:1px solid var(--band-rule);border-radius:6px;padding:20px"><h3>Analytical services</h3><p style="font-size:14px;margin-top:4px">HPLC, MS and purity analysis</p></div>
+        <div style="border:1px solid var(--band-rule);border-radius:6px;padding:20px"><h3>Bulk &amp; scale-up</h3><p style="font-size:14px;margin-top:4px">Gram to kilogram quantities on quote</p></div>
+        <div style="border:1px solid var(--band-rule);border-radius:6px;padding:20px"><h3>Conjugation</h3><p style="font-size:14px;margin-top:4px">Labeling, modification and formulation</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap">
+      <div class="section-head"><div><h2>Reference materials &amp; reagents</h2><p>A selection of proteins, amino acids and reagents available on request, alongside our peptide catalog.</p></div><a href="/catalog" style="font-weight:500">View peptide catalog</a></div>
+      <div class="table-box"><table class="data" data-catalog-table="home"></table></div>
+    </div>
+  </section>
+
+  <section class="band bg-surface">
+    <div class="wrap">
+      <div class="access">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+        <div>
+          <h3 style="margin-bottom:6px">Verified research access required</h3>
+          <p style="color:var(--text)">Products are supplied exclusively to qualified organizations for in vitro laboratory research and preclinical studies. Science1 serves universities, government laboratories, hospital research centers, CROs, and pharmaceutical &amp; biotech R&amp;D groups. Account approval requires verification before purchase.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap" style="display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+      <div class="shot" data-art="info-manufacturing" style="flex:1 1 440px;min-height:360px"></div>
+      <div style="flex:1 1 520px;min-width:0">
+        <p class="kicker">Manufacturing &amp; Quality</p>
+        <h2 style="font-size:clamp(26px,3vw,36px);margin-bottom:18px">Precision synthesis. Rigorous QC.</h2>
+        <p style="font-size:17px;color:var(--text);margin-bottom:16px">Manufacturing is performed in-house using solid-phase peptide synthesis (SPPS) under documented, batch-controlled procedures. Each sequence is purified by preparative RP-HPLC and lyophilized to specification. Synthesis, purification and release testing all happen at one facility, so every lot has a single chain of custody.</p>
+        <p style="font-size:17px;color:var(--text);margin-bottom:24px">Each lot is checked by analytical HPLC for purity and by mass spectrometry for identity before release. A lot-specific Certificate of Analysis ships with every order, and is archived online.</p>
+        <a href="/quality" style="font-weight:500">View quality specifications</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="band bg-surface">
+    <div class="wrap">
+      <div class="section-head"><div><h2>Our team</h2><p>Our team of scientists and account managers are here to support your research.</p></div></div>
+      <div class="grid g-auto-240" data-team></div>
+    </div>
+  </section>
+
+  <section class="band">
+    <div class="wrap" style="display:flex;flex-wrap:wrap;gap:48px">
+      <div style="flex:1 1 520px;min-width:0">
+        <div class="section-head" style="margin-bottom:16px"><h2>Technical resources</h2><a href="/resources" style="font-weight:500">View all</a></div>
+        <div data-notes></div>
+      </div>
+      <div class="card" style="flex:1 1 360px;align-self:flex-start">
+        <h3 style="font-size:20px;margin-bottom:8px">Find a certificate of analysis</h3>
+        <p class="muted" style="font-size:15px;margin-bottom:18px">Enter the lot number printed on the label.</p>
+        <form data-lot style="display:flex;flex-wrap:wrap;gap:8px">
+          <div style="flex:1 1 180px"><label for="lot-home">Lot number</label><input id="lot-home" class="mono" placeholder="S1-[CAT]-[LOT]"></div>
+          <button class="btn btn-dark" type="submit" style="align-self:flex-end">Look up</button>
+        </form>
+        <p class="form-msg" role="status"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="band bg-surface">
+    <div class="wrap">
+      <h2 style="margin-bottom:28px">How can we help?</h2>
+      <div class="grid g-auto-280">
+        <div class="card"><h3>Talk to a specialist</h3><p style="color:var(--text);margin:8px 0 16px">Questions about a product, a lot or an order.</p><a href="/contact" style="font-weight:500">Contact us</a></div>
+        <div class="card"><h3>Request a quote</h3><p style="color:var(--text);margin:8px 0 16px">Bulk quantities, custom synthesis or services.</p><a href="/custom-synthesis" style="font-weight:500">Get a quote</a></div>
+        <div class="card"><h3>Open an account</h3><p style="color:var(--text);margin:8px 0 16px">Account verification for ordering access.</p><a href="/account" style="font-weight:500">Apply now</a></div>
+      </div>
+    </div>
+  </section>
+</Base>
+
+<script>
+  // Hero search → catalog
+  const hq = document.getElementById('hero-q');
+  hq?.closest('form')?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const v = (hq).value.trim();
+    window.location.href = v ? '/catalog?q=' + encodeURIComponent(v) : '/catalog';
+  });
+</script>

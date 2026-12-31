@@ -1,0 +1,33 @@
+---
+import Base from '../../layouts/Base.astro';
+export const prerender = true;
+const title = 'What peptide purity actually means';
+---
+<Base title={title} path={"/resources/purity-explained"}>
+<div class="wrap" style="padding:20px 24px 72px">
+    <nav class="crumbs" aria-label="Breadcrumb" style="padding-top:0"><a href="/">Home</a> / <a href="/resources">Resources</a> / <span style="color:var(--ink)">Technical note</span></nav>
+    <article class="prose" style="padding-top:24px">
+      <p class="mono muted" style="font-size:13px;margin-bottom:8px">Analytics · November 18, 2026</p>
+      <h1 style="font-size:clamp(28px,3.4vw,40px);margin-bottom:16px">Purity versus net content in peptides and proteins</h1>
+      <p style="font-size:18px;color:var(--text)">Two numbers on a certificate are easy to confuse: chromatographic purity and net peptide content. They measure different things, and knowing the difference matters whenever an experiment depends on the actual amount of material delivered to a well or an animal.</p>
+
+      <h2>Purity: how much of the peptide-related material is the target</h2>
+      <p>Purity by RP-HPLC describes the target compound as a fraction of all the peptide-related species the method detects. A result of 98% means that, of everything that absorbs at the detection wavelength and elutes from the column, 98% of the peak area belongs to the intended peptide and 2% to related impurities such as deletion or truncation sequences. It is a measure of how clean the synthesis and purification were. It says nothing about how much non-peptide mass is also in the vial.</p>
+
+      <h2>Net peptide content: how much of the vial is actually peptide</h2>
+      <p>A lyophilized peptide is rarely 100% peptide by weight. The solid also contains bound water and counter-ions left from synthesis and purification, and sometimes residual salts. Net peptide content is the percentage of the total weighed mass that is the peptide itself, with these other components subtracted. A vial labeled 10 mg at, say, 80% net peptide content contains about 8 mg of actual peptide; the remaining mass is water and counter-ion.</p>
+
+      <h2>Why the distinction matters</h2>
+      <p>Consider a 10 mg vial of a peptide that is 99% pure by HPLC but 78% net peptide content. The material is very clean, yet only about 7.8 mg of it is peptide. If you prepare a stock solution assuming the full 10 mg is peptide, every downstream concentration is roughly a fifth too high. For qualitative work that may not matter; for dose-response curves, binding constants or any quantitative assay, it introduces a systematic error. This is why high purity and accurate content are both required, and why they are reported separately.</p>
+
+      <h2>What drives net content</h2>
+      <p>Counter-ion identity is a major factor. Trifluoroacetate and acetate add different masses, and sequences rich in basic residues bind more counter-ion. Hygroscopic peptides take up more water. Because these vary by sequence and by lot, net peptide content is measured per lot rather than assumed, commonly by quantitative amino acid analysis or nitrogen determination, and reported on the certificate.</p>
+
+      <h2>Working with the numbers</h2>
+      <p>When precise concentrations matter, calculate from net peptide content, not from the nominal vial weight: multiply the weighed mass by the net content percentage to get the true peptide mass, then prepare your solution from that. When a certificate reports only purity and you need accurate dosing, ask the supplier for the net peptide content before you weigh out material.</p>
+
+      <p class="muted" style="font-size:14px;margin-top:24px">This note is general reference material. [Add citations and confirm how Science1 reports net content before publication.]</p>
+      <p style="margin-top:12px"><a href="/resources" style="font-weight:500">← Back to resources</a></p>
+    </article>
+  </div>
+</Base>

@@ -1,0 +1,96 @@
+---
+import Search from './react/Search.tsx';
+import CartButton from './react/CartButton.tsx';
+---
+<header class="site">
+  <div class="wrap hdr">
+    <a class="logo" href="/" aria-label="Science1 home"><span class="mark">S1</span><span class="word">Science1</span></a>
+    <button class="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+    <nav class="primary" id="primary-nav" aria-label="Primary">
+      <span class="products-group" style="display:flex;align-items:stretch">
+        <a href="/catalog" id="products-link" style="padding-right:4px">Products</a>
+        <button type="button" id="products-btn" aria-expanded="false" aria-controls="mega" aria-label="Open products menu" style="padding-left:4px">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+        </button>
+      </span>
+      <a href="/services">Services</a>
+      <a href="/custom-synthesis">Custom synthesis</a>
+      <a href="/quality">Quality</a>
+      <a href="/resources">Resources</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:10px">
+      <Search client:idle />
+      <CartButton client:idle />
+    </div>
+  </div>
+  <div class="mega" id="mega">
+    <div class="wrap mega-grid">
+      <div>
+        <h4>Catalog</h4>
+        <ul>
+          <li><a href="/catalog" style="font-weight:500;color:var(--action)">Peptide catalog (A–Z)</a></li>
+          <li><a href="/custom-synthesis">Custom peptide synthesis</a></li>
+          <li><a href="/custom-synthesis">Custom protein expression</a></li>
+          <li><a href="/services">Amino acids &amp; reagents (on request)</a></li>
+          <li><a href="/contact">Request a product</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li><a href="/custom-synthesis">Custom peptide synthesis</a></li>
+          <li><a href="/custom-synthesis">Custom protein expression</a></li>
+          <li><a href="/services">Analytical &amp; QC services</a></li>
+          <li><a href="/services">Bulk &amp; scale-up manufacturing</a></li>
+          <li><a href="/services">Conjugation &amp; labeling</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Documentation</h4>
+        <ul>
+          <li><a href="/resources">Certificates of analysis</a></li>
+          <li><a href="/resources">Safety data sheets</a></li>
+          <li><a href="/resources">Product catalog (PDF)</a></li>
+          <li><a href="/resources">Technical notes</a></li>
+          <li><a href="/resources">Handling &amp; storage</a></li>
+        </ul>
+      </div>
+      <div class="promo">
+        <h3>Research accounts</h3>
+        <p class="muted">Verified accounts for universities, CROs, hospital research centers and biotech R&amp;D groups.</p>
+        <a class="btn btn-dark" href="/account">Open an account</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<script>
+  // Mobile nav toggle + Products mega-menu (ported interaction, framework-free).
+  const toggle = document.querySelector('.menu-toggle');
+  const nav = document.getElementById('primary-nav');
+  toggle?.addEventListener('click', () => {
+    const open = nav?.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', String(!!open));
+  });
+  const megaBtn = document.getElementById('products-btn');
+  const mega = document.getElementById('mega');
+  const setMega = (open: boolean) => {
+    mega?.classList.toggle('open', open);
+    megaBtn?.setAttribute('aria-expanded', String(open));
+  };
+  megaBtn?.addEventListener('click', (e) => {
+    e.preventDefault();
+    setMega(!mega?.classList.contains('open'));
+  });
+  document.addEventListener('click', (e) => {
+    const t = e.target as HTMLElement;
+    if (!t.closest('.products-group') && !t.closest('#mega')) setMega(false);
+  });
+  document.addEventListener('keydown', (e) => {
+    if ((e as KeyboardEvent).key === 'Escape') setMega(false);
+  });
+</script>

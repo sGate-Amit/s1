@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+export const prerender = true;
+const title = 'Contact';
+const description = 'Contact Science1 about products, custom synthesis, quotes and research accounts.';
+---
+<Base title={title} description={description} path={"/contact"}>
+<div class="wrap" style="padding:20px 24px 72px">
+    <nav class="crumbs" aria-label="Breadcrumb" style="padding-top:0"><a href="/">Home</a> / <span style="color:var(--ink)">Contact</span></nav>
+    <div style="display:flex;flex-wrap:wrap;gap:48px;padding-top:24px">
+      <div style="flex:1 1 360px;min-width:0">
+        <h1 style="font-size:clamp(28px,3.4vw,40px);margin-bottom:24px">Contact us</h1>
+        <dl class="chips" style="display:grid;grid-template-columns:auto 1fr;gap:14px 24px;font-size:16px">
+          <dt class="muted">Orders</dt><dd style="margin:0"><a href="/contact">orders@science1.com</a></dd>
+          <dt class="muted">Technical</dt><dd style="margin:0"><a href="/contact">support@science1.com</a></dd>
+        </dl>
+      </div>
+      <form class="card" data-form="contact" style="flex:1 1 480px;display:flex;flex-direction:column;gap:14px">
+        <h2 style="font-size:22px">Send a message</h2>
+        <div class="form-grid">
+          <div><label for="cf-name">Full name</label><input id="cf-name" required autocomplete="name"></div>
+          <div><label for="cf-email">Email</label><input id="cf-email" type="email" required autocomplete="email"></div>
+        </div>
+        <div><label for="cf-topic">Topic</label><select id="cf-topic"><option>Product or lot question</option><option>Order or shipping</option><option>Account verification</option><option>Custom synthesis or services</option><option>Other</option></select></div>
+        <div><label for="cf-msg">Message</label><textarea id="cf-msg" required></textarea></div>
+        <button class="btn btn-primary" type="submit">Send message</button>
+        <p class="form-msg" role="status"></p>
+      </form>
+    </div>
+  </div>
+</Base>

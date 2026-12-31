@@ -1,0 +1,32 @@
+---
+import Base from '../../layouts/Base.astro';
+export const prerender = true;
+const title = 'GHK-Cu and the biology of skin aging';
+---
+<Base title={title} path={"/resources/anti-aging"}>
+<div class="wrap" style="padding:20px 24px 72px">
+    <nav class="crumbs" aria-label="Breadcrumb" style="padding-top:0"><a href="/">Home</a> / <a href="/resources">Resources</a> / <span style="color:var(--ink)">Technical note</span></nav>
+    <article class="prose" style="padding-top:24px">
+      <p class="mono muted" style="font-size:13px;margin-bottom:8px">Synthesis · September 12, 2026</p>
+      <h1 style="font-size:clamp(28px,3.4vw,40px);margin-bottom:16px">Industrial production of amino acids: fermentation and synthetic routes</h1>
+      <p style="font-size:18px;color:var(--text)">Amino acids are the building blocks of peptides and proteins, and the starting materials for much of the catalog described elsewhere on this site. They are manufactured at scale by four main routes: microbial fermentation, enzymatic catalysis, chemical synthesis, and extraction from protein hydrolysates. The route chosen for a given amino acid depends on its structure, the stereochemistry required, and the economics of the available feedstocks.</p>
+
+      <h2>Microbial fermentation</h2>
+      <p>Fermentation is the dominant industrial route for most proteinogenic L-amino acids, including L-glutamate, L-lysine, L-threonine and L-tryptophan. Engineered strains of bacteria such as <em>Corynebacterium glutamicum</em> and <em>Escherichia coli</em> are grown on carbohydrate feedstocks, where their native biosynthetic pathways are redirected to overproduce a target amino acid.</p>
+      <p>Strain development is central to yield. Classical approaches remove feedback inhibition on the committed enzymes of a pathway, so the cell no longer down-regulates synthesis as product accumulates. Modern metabolic engineering extends this by amplifying rate-limiting enzymes, deleting competing branch pathways, and improving transport of the product out of the cell. Because fermentation uses the cell's own stereospecific enzymes, it yields optically pure L-amino acids directly, which is a decisive advantage for products that must be a single enantiomer.</p>
+
+      <h2>Enzymatic and biocatalytic routes</h2>
+      <p>Where a suitable precursor is cheap, isolated enzymes or whole-cell biocatalysts can convert it to the target amino acid in one or a few steps. Aminoacylase resolution, for example, separates a single enantiomer from a chemically synthesized racemic mixture by selectively hydrolyzing one acyl-amino acid and leaving the other unreacted. Aspartase converts fumarate and ammonia to L-aspartate, which in turn is a precursor to L-alanine by enzymatic decarboxylation. These routes combine the stereoselectivity of biology with the simplicity of a defined chemical input.</p>
+
+      <h2>Chemical synthesis</h2>
+      <p>Purely chemical synthesis remains important for amino acids that are not proteinogenic, that are needed as the D-enantiomer, or whose fermentation is impractical. The Strecker synthesis, which builds an amino acid from an aldehyde, ammonia and a cyanide source via an aminonitrile intermediate, is a classic example still used for glycine and D,L-methionine. Chemical routes typically produce a racemate, so they are paired with a resolution step, either enzymatic as above or by diastereomeric crystallization, when a single enantiomer is required.</p>
+
+      <h2>Downstream processing and quality</h2>
+      <p>Whichever route is used, the crude product is separated from biomass, media components or synthetic byproducts and purified by crystallization, ion-exchange chromatography or membrane processes. Identity and purity are confirmed analytically before release. For reference-grade material, this means confirming the structure by mass spectrometry, quantifying purity by chromatography, and verifying optical rotation or chiral analysis where enantiomeric purity matters.</p>
+      <p>The protected amino acid derivatives used in solid-phase peptide synthesis, such as Fmoc- and Boc-protected residues, are prepared from these purified amino acids by selectively masking the reactive side-chain and backbone groups. Their quality directly determines the quality of the peptides built from them, which is why characterized building blocks and lot-specific documentation matter at every step of the supply chain.</p>
+
+      <p class="muted" style="font-size:14px;margin-top:24px">This note is general reference material. [Add citations to primary literature and review articles before publication.]</p>
+      <p style="margin-top:12px"><a href="/resources" style="font-weight:500">← Back to resources</a></p>
+    </article>
+  </div>
+</Base>

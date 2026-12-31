@@ -1,0 +1,146 @@
+---
+import Base from '../../layouts/Base.astro';
+import ProductGallery from '../../components/react/ProductGallery.tsx';
+import ProductBuyBox from '../../components/react/ProductBuyBox.tsx';
+import { getProduct, listProducts } from '../../lib/products';
+import { money, excerpt } from '../../lib/format';
+import { SITE_URL } from '../../lib/config';
+
+// SSR — product data comes from Medusa per request.
+export const prerender = false;
+
+const { handle } = Astro.params;
+const product = await getProduct(handle!);
+
+if (!product) {
+  return new Response(null, { status: 404, statusText: 'Product not found' });
+}
+
+const category = product.categories[0];
+const related = category
+  ? (await listProducts({ categoryId: category.id, limit: 4 })).products.filter((p) => p.id !== product.id).slice(0, 3)
+  : [];
+
+const chips = [
+  product.formula && product.formula !== '[—]' ? { label: 'Formula', value: product.formula } : null,
+  product.mw && product.mw !== '[—]' ? { label: 'Mol. weight', value: product.mw } : null,
+  { label: 'Catalog no.', value: product.catalogNo || product.handle },
+].filter(Boolean) as { label: string; value: string }[];
+
+// Product structured data for rich results.
+const offers = product.variants
+  .filter((v) => v.unitPrice != null)
+  .map((v) => ({
+    '@type': 'Offer',
+    sku: v.sku || undefined,
+    price: v.unitPrice,
+    priceCurrency: product.currency.toUpperCase(),
+    availability: v.inStock ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock',
+    url: `${SITE_URL}/products/${product.handle}`,
+  }));
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Product',
+  name: product.title,
+  description: excerpt(product.description, 300),
+  sku: product.catalogNo || product.handle,
+  image: product.images.map((i) => i.url),
+  category: category?.name,
+  offers: offers.length > 1 ? { '@type': 'AggregateOffer', offers, priceCurrency: product.currency.toUpperCase(), lowPrice: product.priceFrom } : offers[0],
+};
+const description = excerpt(product.description || product.subtitle, 160);
+---
+<Base title={product.title} description={description} path={`/products/${product.handle}`} jsonLd={jsonLd}>
+  <div class="wrap">
+    <nav class="crumbs" aria-label="Breadcrumb">
+      <a href="/">Home</a> / <a href="/catalog">Catalog</a>
+      {category && <> / <a href={`/catalog?category=${category.handle}`}>{category.name}</a></>}
+      / <span style="color:var(--ink)">{product.title}</span>
+    </nav>
+
+    <div class="pdp">
+      <ProductGallery client:visible images={product.images} title={product.title} />
+
+      <div class="pdp-info">
+        <p class="mono muted" style="font-size:14px;margin-bottom:8px">
+          Cat. no. {product.catalogNo}{product.cas ? `, CAS ${product.cas}` : ''}
+        </p>
+        <h1 style="font-size:clamp(28px,3.4vw,38px);margin-bottom:6px">{product.title}</h1>
+        <p style="font-size:17px;color:var(--text)">
+          {category && <span class="tag">{category.name}</span>} &nbsp;{product.subtitle}
+        </p>
+
+        <div class="chips">
+          {chips.map((c) => (
+            <div class="chip"><span>{c.label}</span><b class="mono" style="font-weight:400">{c.value}</b></div>
+          ))}
+        </div>
+
+        <ProductBuyBox client:load product={product} />
+      </div>
+    </div>
+
+    <!-- Product information tabs -->
+    <div class="tabs" role="tablist" aria-label="Product information" style="margin-top:12px">
+      <button type="button" role="tab" class="tab on" data-tab="desc">Description</button>
+      <button type="button" role="tab" class="tab" data-tab="spec">Specifications</button>
+      <button type="button" role="tab" class="tab" data-tab="docs">Documents</button>
+      <button type="button" role="tab" class="tab" data-tab="handling">Handling &amp; terms</button>
+    </div>
+
+    <div class="tabpanel" data-panel="desc">
+      <p style="color:var(--text);margin-bottom:16px">{product.description || 'Characterized research material supplied direct from synthesis.'}</p>
+      <p style="color:var(--text)">[Scientific background and references, written and reviewed by the company’s scientists.]</p>
+    </div>
+    <div class="tabpanel" data-panel="spec" hidden>
+      <div class="table-box"><table class="spec"><tbody>
+        <tr><th scope="row">Catalog number</th><td class="mono" style="font-size:14px">{product.catalogNo}</td></tr>
+        {category && <tr><th scope="row">Category</th><td>{category.name}</td></tr>}
+        {product.sequence && product.sequence !== '[—]' && <tr><th scope="row">Sequence</th><td class="mono" style="font-size:14px">{product.sequence}</td></tr>}
+        {product.formula && <tr><th scope="row">Molecular formula</th><td class="mono" style="font-size:14px">{product.formula}</td></tr>}
+        {product.mw && <tr><th scope="row">Molecular weight</th><td class="mono" style="font-size:14px">{product.mw}</td></tr>}
+        <tr><th scope="row">CAS number</th><td class="mono" style="font-size:14px">{product.cas || '—'}</td></tr>
+        <tr><th scope="row">Available sizes</th><td>{product.variants.map((v) => v.title).join(', ')}</td></tr>
+      </tbody></table></div>
+    </div>
+    <div class="tabpanel" data-panel="docs" hidden>
+      <div class="doclist">
+        <div class="row"><div><strong>Certificate of Analysis</strong><p class="muted mono" style="font-size:14px">Lot-specific, released per batch</p></div><a href="/resources" style="font-weight:500">Download PDF</a></div>
+        <div class="row"><div><strong>HPLC chromatogram</strong><p class="muted" style="font-size:14px">Raw trace, current lot</p></div><a href="/resources" style="font-weight:500">Download PDF</a></div>
+        <div class="row"><div><strong>Safety data sheet</strong><p class="muted" style="font-size:14px">GHS format</p></div><a href="/resources" style="font-weight:500">Download PDF</a></div>
+      </div>
+    </div>
+    <div class="tabpanel" data-panel="handling" hidden>
+      <div style="display:flex;flex-direction:column;gap:12px;color:var(--text)">
+        <p><strong style="color:var(--ink)">Storage:</strong> Store lyophilized at 2–8 °C; see the lot CoA for specifics.</p>
+        <p><strong style="color:var(--ink)">Shipping:</strong> Shipped with appropriate cold-chain packaging.</p>
+        <p><strong style="color:var(--ink)">Terms of supply:</strong> Supplied to verified research organizations for laboratory research. See <a href="/terms">Terms &amp; Conditions</a>.</p>
+      </div>
+    </div>
+
+    {related.length > 0 && (
+      <section style="margin:48px 0">
+        <h2 style="font-size:20px;margin-bottom:16px">Related products</h2>
+        <div class="related-grid">
+          {related.map((r) => (
+            <a class="related-card" href={`/products/${r.handle}`}>
+              <p class="mono muted" style="font-size:13px">{r.catalogNo}</p>
+              <strong>{r.title}</strong>
+              <p class="mono" style="font-size:14px;margin-top:6px">{r.priceFrom != null ? `from ${money(r.priceFrom, r.currency)}` : ''}</p>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+  </div>
+
+  <script>
+    // Tab switching for the product information panels.
+    const tabs = document.querySelectorAll<HTMLButtonElement>('.tab[data-tab]');
+    const panels = document.querySelectorAll<HTMLElement>('.tabpanel[data-panel]');
+    tabs.forEach((t) => t.addEventListener('click', () => {
+      tabs.forEach((x) => x.classList.toggle('on', x === t));
+      panels.forEach((p) => { p.hidden = p.dataset.panel !== t.dataset.tab; });
+    }));
+  </script>
+</Base>
