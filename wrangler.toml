@@ -1,0 +1,9 @@
+# Cloudflare Pages deployment config.
+# The Astro Cloudflare adapter emits ./dist with a _worker.js for SSR.
+name = "science1-storefront"
+compatibility_date = "2024-11-01"
+compatibility_flags = ["nodejs_compat"]
+pages_build_output_dir = "./dist"
+
+# Set PUBLIC_* variables in the Cloudflare Pages dashboard (Production & Preview),
+# or with `npx wrangler pages secret put` / project vars. Do not commit secrets.
