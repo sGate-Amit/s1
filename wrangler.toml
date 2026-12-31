@@ -1,9 +1,13 @@
-# Cloudflare Pages deployment config.
+# Cloudflare Workers deployment config.
 # The Astro Cloudflare adapter emits ./dist with a _worker.js for SSR.
-name = "science1-storefront"
+name = "science1-storefront" # must match your Worker's name in Cloudflare
+main = "./dist/_worker.js/index.js"
 compatibility_date = "2024-11-01"
 compatibility_flags = ["nodejs_compat"]
-pages_build_output_dir = "./dist"
 
-# Set PUBLIC_* variables in the Cloudflare Pages dashboard (Production & Preview),
-# or with `npx wrangler pages secret put` / project vars. Do not commit secrets.
+[assets]
+directory = "./dist"
+binding = "ASSETS"
+
+# Set PUBLIC_* values as build variables in the Worker's build settings.
+# Astro reads them during the build. Do not commit secrets.
