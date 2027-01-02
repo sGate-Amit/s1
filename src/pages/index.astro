@@ -1,12 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
-import Illustration from '../components/Illustration.astro';
-import { listProducts } from '../lib/products';
-import { money } from '../lib/format';
-import { team, technicalNotes } from '../lib/content';
-// Server-rendered (not prerendered) so the reference-materials table below
-// reflects live Medusa catalog data rather than a build-time snapshot.
-export const prerender = false;
+export const prerender = true;
 const title = 'Science1 — Research Proteins, Peptides & Reference Materials';
 const description = 'Characterized research proteins, peptides and reference materials, supplied direct from synthesis to verified research organizations.';
 const jsonLd = {
@@ -14,7 +8,6 @@ const jsonLd = {
   url: import.meta.env.PUBLIC_SITE_URL || 'https://s1.example.com',
   description: description,
 };
-const { products: referenceProducts } = await listProducts({ order: 'title', limit: 6 });
 ---
 <Base title={title} description={description} path="/" jsonLd={jsonLd}>
 <section class="hero">
@@ -35,7 +28,7 @@ const { products: referenceProducts } = await listProducts({ order: 'title', lim
         </div>
       </div>
       <div class="hero-side">
-        <Illustration name="info-offering" style="min-height:300px" />
+        <div class="shot" data-art="info-offering" style="min-height:300px"></div>
       </div>
     </div>
   </section>
@@ -52,28 +45,7 @@ const { products: referenceProducts } = await listProducts({ order: 'title', lim
   <section class="band" style="padding-bottom:24px">
     <div class="wrap">
       <div class="section-head"><div><h2>Products &amp; services</h2><p>Browse the peptide catalog, or request custom synthesis and other product families.</p></div><a href="/catalog" style="font-weight:500">View peptide catalog</a></div>
-      <div class="grid g-auto-260">
-        <div class="card">
-          <h3>Catalog peptides</h3>
-          <p class="muted" style="margin:8px 0 16px">Characterized peptides supplied with lot-specific documentation.</p>
-          <a class="mono" href="/catalog" style="font-weight:500">Browse catalog &rarr;</a>
-        </div>
-        <div class="card">
-          <h3>Custom synthesis</h3>
-          <p class="muted" style="margin:8px 0 16px">Peptides and proteins made to your sequence and specification.</p>
-          <a class="mono" href="/custom-synthesis" style="font-weight:500">Request a quote &rarr;</a>
-        </div>
-        <div class="card">
-          <h3>Proteins &amp; antibodies</h3>
-          <p class="muted" style="margin:8px 0 16px">Recombinant proteins, carrier proteins and antibodies on request.</p>
-          <a class="mono" href="/contact" style="font-weight:500">Enquire &rarr;</a>
-        </div>
-        <div class="card">
-          <h3>Amino acids &amp; reagents</h3>
-          <p class="muted" style="margin:8px 0 16px">Free and protected amino acids, buffers and biochemicals on request.</p>
-          <a class="mono" href="/contact" style="font-weight:500">Enquire &rarr;</a>
-        </div>
-      </div>
+      <div class="grid g-auto-260" data-categories></div>
     </div>
   </section>
 
@@ -97,32 +69,7 @@ const { products: referenceProducts } = await listProducts({ order: 'title', lim
   <section class="band">
     <div class="wrap">
       <div class="section-head"><div><h2>Reference materials &amp; reagents</h2><p>A selection of proteins, amino acids and reagents available on request, alongside our peptide catalog.</p></div><a href="/catalog" style="font-weight:500">View peptide catalog</a></div>
-      <div class="table-box">
-        <table class="data">
-          <thead>
-            <tr>
-              <th scope="col">Cat. no.</th>
-              <th scope="col">Name</th>
-              <th scope="col">Category</th>
-              <th scope="col">CAS</th>
-              <th scope="col" class="num">From</th>
-            </tr>
-          </thead>
-          <tbody>
-            {referenceProducts.length === 0 ? (
-              <tr><td colspan="5" class="muted">Catalog unavailable right now — <a href="/catalog">browse the full catalog</a>.</td></tr>
-            ) : referenceProducts.map((p) => (
-              <tr>
-                <td class="mono" style="font-size:14px">{p.catalogNo}</td>
-                <td><a href={`/products/${p.handle}`} style="font-weight:600">{p.title}</a></td>
-                <td>{p.categories[0]?.name ? <span class="tag">{p.categories[0].name}</span> : null}</td>
-                <td class="mono" style="font-size:14px">{p.cas || '—'}</td>
-                <td class="num mono">{p.priceFrom != null ? `from ${money(p.priceFrom, p.currency)}` : '—'}</td>
-              </tr>
-            ))}
-          </tbody>
-        </table>
-      </div>
+      <div class="table-box"><table class="data" data-catalog-table="home"></table></div>
     </div>
   </section>
 
@@ -140,7 +87,7 @@ const { products: referenceProducts } = await listProducts({ order: 'title', lim
 
   <section class="band">
     <div class="wrap" style="display:flex;flex-wrap:wrap;gap:48px;align-items:center">
-      <Illustration name="info-manufacturing" style="flex:1 1 440px;min-height:360px" />
+      <div class="shot" data-art="info-manufacturing" style="flex:1 1 440px;min-height:360px"></div>
       <div style="flex:1 1 520px;min-width:0">
         <p class="kicker">Manufacturing &amp; Quality</p>
         <h2 style="font-size:clamp(26px,3vw,36px);margin-bottom:18px">Precision synthesis. Rigorous QC.</h2>
@@ -154,15 +101,7 @@ const { products: referenceProducts } = await listProducts({ order: 'title', lim
   <section class="band bg-surface">
     <div class="wrap">
       <div class="section-head"><div><h2>Our team</h2><p>Our team of scientists and account managers are here to support your research.</p></div></div>
-      <div class="grid g-auto-240">
-        {team.map((member) => (
-          <div class="card">
-            <div style="width:40px;height:40px;border-radius:50%;background:var(--action);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:14px;margin-bottom:12px">{member.initials}</div>
-            <h3>{member.role}</h3>
-            <p class="muted" style="margin-top:6px">{member.blurb}</p>
-          </div>
-        ))}
-      </div>
+      <div class="grid g-auto-240" data-team></div>
     </div>
   </section>
 
@@ -170,14 +109,7 @@ const { products: referenceProducts } = await listProducts({ order: 'title', lim
     <div class="wrap" style="display:flex;flex-wrap:wrap;gap:48px">
       <div style="flex:1 1 520px;min-width:0">
         <div class="section-head" style="margin-bottom:16px"><h2>Technical resources</h2><a href="/resources" style="font-weight:500">View all</a></div>
-        <div class="doclist">
-          {technicalNotes.map((note) => (
-            <div class="row">
-              <div><strong>{note.title}</strong><p class="muted" style="font-size:14px">{note.blurb}</p></div>
-              <a href={note.href} style="font-weight:500">Read</a>
-            </div>
-          ))}
-        </div>
+        <div data-notes></div>
       </div>
       <div class="card" style="flex:1 1 360px;align-self:flex-start">
         <h3 style="font-size:20px;margin-bottom:8px">Find a certificate of analysis</h3>
