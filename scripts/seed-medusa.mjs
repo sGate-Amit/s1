@@ -34,7 +34,7 @@ if (!BASE || !TOKEN) {
 }
 
 const data = JSON.parse(fs.readFileSync(path.join(__dirname, 'catalog-data.json'), 'utf8'));
-const headers = { Authorization: `Basic ${TOKEN}`, 'Content-Type': 'application/json' };
+const headers = { Authorization: `Bearer ${TOKEN}`, 'Content-Type': 'application/json' };
 
 async function api(method, pathname, body) {
   const res = await fetch(`${BASE}${pathname}`, {
@@ -58,7 +58,7 @@ async function uploadImages(files) {
     fd.append('files', new Blob([fs.readFileSync(abs)], { type: 'image/jpeg' }), file);
     const res = await fetch(`${BASE}/admin/uploads`, {
       method: 'POST',
-      headers: { Authorization: `Basic ${TOKEN}` },
+      headers: { Authorization: `Bearer ${TOKEN}` },
       body: fd,
     });
     if (!res.ok) {
@@ -135,7 +135,7 @@ async function main() {
       description: detail?.desc || `${row.name} — characterized research material supplied direct from synthesis.`,
       options: [{ title: 'Size', values: sizes.map((s) => s.mg) }],
       variants,
-      categories: categoryByName[row.category] ? [{ id: categoryByName[row.category] }] : [],
+      category_ids: categoryByName[row.category] ? [categoryByName[row.category]] : [],
       sales_channels: [{ id: salesChannelId }],
       ...(shippingProfileId ? { shipping_profile_id: shippingProfileId } : {}),
       ...(imageUrls.length ? { images: imageUrls.map((url) => ({ url })) } : {}),

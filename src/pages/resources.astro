@@ -1,6 +1,5 @@
 ---
 import Base from '../layouts/Base.astro';
-import { technicalNotes, faqs } from '../lib/content';
 export const prerender = true;
 const title = 'Resources';
 const description = 'Certificates of analysis, safety data sheets, technical notes and handling guidance from Science1.';
@@ -27,42 +26,8 @@ const description = 'Certificates of analysis, safety data sheets, technical not
       </div>
     </div>
     <h2 style="margin-bottom:16px">Technical notes</h2>
-    <div class="doclist" style="margin-bottom:56px">
-      {technicalNotes.map((note) => (
-        <div class="row">
-          <div><strong>{note.title}</strong><p class="muted" style="font-size:14px">{note.blurb}</p></div>
-          <a href={note.href} style="font-weight:500">Read</a>
-        </div>
-      ))}
-    </div>
+    <div data-notes style="margin-bottom:56px"></div>
     <h2 style="margin-bottom:16px">Frequently asked questions</h2>
-    <div class="doclist faq">
-      {faqs.map((item) => (
-        <details class="row">
-          <summary>{item.q}</summary>
-          <p class="muted" style="font-size:14px;margin-top:10px">{item.a}</p>
-        </details>
-      ))}
-    </div>
+    <div class="doclist" data-faq></div>
   </div>
 </Base>
-
-<style>
-  .faq .row{display:block;cursor:default}
-  .faq summary{cursor:pointer;font-weight:600;color:var(--ink);list-style:none}
-  .faq summary::-webkit-details-marker{display:none}
-  .faq summary::before{content:'+';display:inline-block;width:18px;color:var(--action);font-weight:700}
-  .faq details[open] summary::before{content:'\2212'}
-</style>
-
-<script>
-  // Explicit toggle so the accordion doesn't depend on the browser's
-  // default <details> handling, which some embedded preview panes swallow.
-  document.querySelectorAll<HTMLElement>('.faq summary').forEach((summary) => {
-    summary.addEventListener('click', (e) => {
-      e.preventDefault();
-      const details = summary.closest('details');
-      if (details) details.open = !details.open;
-    });
-  });
-</script>
