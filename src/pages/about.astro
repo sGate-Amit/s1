@@ -1,5 +1,7 @@
 ---
 import Base from '../layouts/Base.astro';
+import Illustration from '../components/Illustration.astro';
+import { team } from '../lib/content';
 export const prerender = true;
 const title = 'About';
 const description = 'Science1 — research proteins, peptides and reference materials, supplied direct from synthesis.';
@@ -15,7 +17,7 @@ const description = 'Science1 — research proteins, peptides and reference mate
         <p style="font-size:17px;color:var(--text);margin-bottom:4px">Thank You,</p>
         <p style="font-size:17px;color:var(--ink);font-weight:600">Science1 Team</p>
       </div>
-      <div class="shot" data-art="scene-hero" style="flex:1 1 400px;min-height:320px"></div>
+      <Illustration name="scene-hero" style="flex:1 1 400px;min-height:320px" />
     </div>
     <h2 style="margin-bottom:20px">How we work</h2>
     <div class="grid g-auto-280" style="margin-bottom:56px">
@@ -25,6 +27,14 @@ const description = 'Science1 — research proteins, peptides and reference mate
     </div>
     <h2 style="margin-bottom:8px">Our team</h2>
     <p class="muted" style="margin:0 0 20px">Our team of scientists and account managers are here to support your research.</p>
-    <div class="grid g-auto-240" data-team></div>
+    <div class="grid g-auto-240">
+      {team.map((member) => (
+        <div class="card">
+          <div style="width:40px;height:40px;border-radius:50%;background:var(--action);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:14px;margin-bottom:12px">{member.initials}</div>
+          <h3>{member.role}</h3>
+          <p class="muted" style="margin-top:6px">{member.blurb}</p>
+        </div>
+      ))}
+    </div>
   </div>
 </Base>

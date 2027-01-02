@@ -3,11 +3,11 @@ import Base from '../layouts/Base.astro';
 import AccountApp from '../components/react/AccountApp.tsx';
 export const prerender = false;
 ---
-<Base title="Research account" description="Sign in or open a verified research account with Science1." path="/account" noindex={true}>
-  <div class="wrap" style="padding:32px 0 72px;max-width:1000px">
-    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span style="color:var(--ink)">Account</span></nav>
-    <h1 style="font-size:clamp(26px,3vw,34px);margin:16px 0 8px">Research account</h1>
-    <p class="muted" style="margin-bottom:24px">Ordering is open to verified research organizations — universities, CROs, hospital research centers and biotech R&amp;D groups.</p>
-    <AccountApp client:only="react" />
+<Base title="Open an account" description="Sign in or open a verified research account with Science1." path="/account" noindex={true}>
+  <div class="wrap" style="padding:32px 24px 72px;max-width:1280px">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / <span style="color:var(--ink)">Accounts</span></nav>
+    <div style="margin-top:16px">
+      <AccountApp client:only="react" />
+    </div>
   </div>
 </Base>

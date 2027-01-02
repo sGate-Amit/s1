@@ -1,0 +1,33 @@
+---
+import Base from '../../layouts/Base.astro';
+export const prerender = true;
+const title = 'Storage & stability guidelines';
+---
+<Base title={title} path={"/resources/storage-and-stability"}>
+<div class="wrap" style="padding:20px 24px 72px">
+    <nav class="crumbs" aria-label="Breadcrumb" style="padding-top:0"><a href="/">Home</a> / <a href="/resources">Resources</a> / <span style="color:var(--ink)">Technical note</span></nav>
+    <article class="prose" style="padding-top:24px">
+      <p class="mono muted" style="font-size:13px;margin-bottom:8px">Handling &middot; December 3, 2026</p>
+      <h1 style="font-size:clamp(28px,3.4vw,40px);margin-bottom:16px">Storage &amp; stability guidelines</h1>
+      <p style="font-size:18px;color:var(--text)">How a product is stored, both before and after opening, is one of the biggest factors in whether it performs the way its Certificate of Analysis says it should. The right conditions depend on the product class — lyophilized peptide, reconstituted stock, protein, or reagent — so treat this as a starting point and check the specific product&rsquo;s label and CoA for anything more specific.</p>
+
+      <h2>Lyophilized peptides and proteins</h2>
+      <p>Most lyophilized catalog peptides are stable for short-term storage at 2&ndash;8&deg;C, and are best kept at &minus;20&deg;C for longer-term storage, protected from light and moisture. Proteins and antibodies are more sensitive to freeze-thaw and handling than small peptides, so default to the more conservative &minus;20&deg;C unless the product page says otherwise.</p>
+
+      <h2>Reconstituted material</h2>
+      <p>Once dissolved, stability drops substantially for almost every product class. Aliquot reconstituted stock into single-use volumes immediately, and store those aliquots at &minus;20&deg;C or &minus;80&deg;C as appropriate. See the companion note on reconstituting lyophilized peptides for handling guidance before you get to this step.</p>
+
+      <h2>Freeze-thaw cycles</h2>
+      <p>Repeated freeze-thaw cycling is one of the most common, avoidable causes of reduced activity and increased aggregation in a working stock, particularly for proteins and antibodies. Thaw only the aliquot you plan to use in a session, and do not refreeze material that has already been thawed.</p>
+
+      <h2>Room-temperature products</h2>
+      <p>Some reagents — certain buffers, salts and more stable amino acid derivatives — are shipped and stored at room temperature rather than frozen or refrigerated. Storing a room-temperature-stable reagent in the freezer unnecessarily is usually harmless, but freezing a buffer that isn&rsquo;t meant to be frozen can cause precipitation; always check the label rather than assuming colder is always safer.</p>
+
+      <h2>Shipping</h2>
+      <p>Cold-chain items ship on ice packs or dry ice as required for the product class, and arrive with storage instructions specific to that shipment. Transfer cold-chain items to their recommended storage condition as soon as they arrive, rather than leaving them at the shipping temperature.</p>
+
+      <p class="muted" style="font-size:14px;margin-top:24px">This note is general reference material. Always follow any product-specific storage instructions on the Certificate of Analysis.</p>
+      <p style="margin-top:12px"><a href="/resources" style="font-weight:500">&larr; Back to resources</a></p>
+    </article>
+  </div>
+</Base>
