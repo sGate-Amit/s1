@@ -10,6 +10,7 @@ export async function register(input: {
   first_name?: string;
   last_name?: string;
   company_name?: string;
+  metadata?: Record<string, unknown>;
 }) {
   // 1) obtain a registration token, 2) create the customer, 3) log in.
   const token = await sdk.auth.register('customer', 'emailpass', {
@@ -22,6 +23,7 @@ export async function register(input: {
       first_name: input.first_name,
       last_name: input.last_name,
       company_name: input.company_name,
+      metadata: input.metadata,
     },
     {},
     { Authorization: `Bearer ${token}` },
